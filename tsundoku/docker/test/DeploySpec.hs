@@ -22,7 +22,7 @@ import Tsundoku.Examples (dragonBook)
 import Tsundoku.Shelf
 import Tsundoku.Shelf.Sqlite (backupSqlite, withSqliteShelf)
 
-import ShelfAnswers.Rotate
+import ShelfAnswers.Store.Rotate
 -- ANCHOR_END: imports
 
 -- ANCHOR: deploySpec

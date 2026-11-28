@@ -31,9 +31,9 @@ import Tsundoku.Shelf
 import Tsundoku.Shelf.Memory (newMemoryShelf)
 import Tsundoku.Types
 
-import ShelfAnswers.CsvIn
-import ShelfAnswers.Reread
-import ShelfAnswers.StrictSpoiler
+import ShelfAnswers.Import.CsvIn
+import ShelfAnswers.Rating.Reread
+import ShelfAnswers.Search.StrictSpoiler
 -- ANCHOR_END: imports
 
 -- ANCHOR: helpers

@@ -44,8 +44,8 @@ import Tsundoku.Shelf.Memory (newMemoryShelf)
 import Tsundoku.Shelf.Sqlite (withSqliteShelf)
 import Tsundoku.Types
 
-import ShelfAnswers.Episodes
-import ShelfAnswers.Paging
+import ShelfAnswers.Api.Episodes
+import ShelfAnswers.Api.Paging
 -- ANCHOR_END: imports
 
 -- ANCHOR: helpers

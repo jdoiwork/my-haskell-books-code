@@ -41,8 +41,8 @@ import Tsundoku.Shelf
 import Tsundoku.Shelf.Memory (newMemoryShelf)
 import Tsundoku.Types
 
-import ShelfAnswers.LiveSearch
-import ShelfAnswers.FinishBoth
+import ShelfAnswers.Search.LiveSearch
+import ShelfAnswers.Progress.FinishBoth
 -- ANCHOR_END: imports
 
 -- ANCHOR: helpers

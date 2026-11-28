@@ -23,13 +23,13 @@ import Tsundoku.Rating
 import Tsundoku.Reading
 import Tsundoku.Types
 
-import ShelfAnswers.ByKind
-import ShelfAnswers.ColorBar
-import ShelfAnswers.FirstUnread
-import ShelfAnswers.Grades
-import ShelfAnswers.HalfRead
-import ShelfAnswers.Recent
-import ShelfAnswers.Weights
+import ShelfAnswers.Rating.ByKind
+import ShelfAnswers.Progress.ColorBar
+import ShelfAnswers.Progress.FirstUnread
+import ShelfAnswers.Rating.Grades
+import ShelfAnswers.Progress.HalfRead
+import ShelfAnswers.Rating.Recent
+import ShelfAnswers.Rating.Weights
 
 -- ANCHOR: shelfImport
 import CustomSpec

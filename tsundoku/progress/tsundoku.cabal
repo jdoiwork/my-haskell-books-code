@@ -25,12 +25,12 @@ library
                     Tsundoku.Progress
                     Tsundoku.Bar
                     Tsundoku.Examples
-                    ShelfAnswers.Podcast
-                    ShelfAnswers.Grades
-                    ShelfAnswers.LookBack
-                    ShelfAnswers.HalfRead
-                    ShelfAnswers.FirstUnread
-                    ShelfAnswers.ColorBar
+                    ShelfAnswers.Model.Podcast
+                    ShelfAnswers.Rating.Grades
+                    ShelfAnswers.Model.LookBack
+                    ShelfAnswers.Progress.HalfRead
+                    ShelfAnswers.Progress.FirstUnread
+                    ShelfAnswers.Progress.ColorBar
   hs-source-dirs:   src answers
   -- unicode-show: to show Japanese as it is in GHCi (uprint)
   -- unicode-show：GHCi で日本語をそのまま見せるため（uprint）

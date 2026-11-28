@@ -35,18 +35,18 @@ library
                     Tsundoku.Shelf.Sqlite
                     Tsundoku.Shelf.Postgres
                     Tsundoku.Shelf.Config
-                    ShelfAnswers.Podcast
-                    ShelfAnswers.Grades
-                    ShelfAnswers.LookBack
-                    ShelfAnswers.HalfRead
-                    ShelfAnswers.FirstUnread
-                    ShelfAnswers.ColorBar
-                    ShelfAnswers.Weights
-                    ShelfAnswers.Recent
-                    ShelfAnswers.ByKind
-                    ShelfAnswers.Orphans
-                    ShelfAnswers.Tags
-                    ShelfAnswers.Move
+                    ShelfAnswers.Model.Podcast
+                    ShelfAnswers.Rating.Grades
+                    ShelfAnswers.Model.LookBack
+                    ShelfAnswers.Progress.HalfRead
+                    ShelfAnswers.Progress.FirstUnread
+                    ShelfAnswers.Progress.ColorBar
+                    ShelfAnswers.Rating.Weights
+                    ShelfAnswers.Rating.Recent
+                    ShelfAnswers.Rating.ByKind
+                    ShelfAnswers.Store.Orphans
+                    ShelfAnswers.Store.Tags
+                    ShelfAnswers.Store.Move
   hs-source-dirs:   src answers
   -- ANCHOR: deps
   -- unicode-show: to show Japanese as it is in GHCi (uprint)

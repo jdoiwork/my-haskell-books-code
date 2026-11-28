@@ -23,9 +23,9 @@ library
                     Tsundoku.Reading
                     Tsundoku.Card
                     Tsundoku.Examples
-                    ShelfAnswers.Podcast
-                    ShelfAnswers.Grades
-                    ShelfAnswers.LookBack
+                    ShelfAnswers.Model.Podcast
+                    ShelfAnswers.Rating.Grades
+                    ShelfAnswers.Model.LookBack
   hs-source-dirs:   src answers
   -- unicode-show: to show Japanese as it is in GHCi (uprint)
   -- unicode-show：GHCi で日本語をそのまま見せるため（uprint）

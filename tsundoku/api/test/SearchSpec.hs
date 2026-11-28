@@ -26,7 +26,7 @@ import Tsundoku.Import.Types
 import Tsundoku.Search
 import Tsundoku.Types
 
-import ShelfAnswers.TitlesFirst
+import ShelfAnswers.Search.TitlesFirst
 -- ANCHOR_END: imports
 
 -- ANCHOR: spec

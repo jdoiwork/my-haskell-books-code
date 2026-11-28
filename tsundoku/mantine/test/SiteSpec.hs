@@ -28,7 +28,7 @@ import Tsundoku.Shelf.Memory (newMemoryShelf)
 import Tsundoku.Types
 
 import ApiSpec (refusedWith, send, stopped)
-import ShelfAnswers.Alike (alikeApp)
+import ShelfAnswers.Rating.Alike (alikeApp)
 import Tsundoku.Review (similarTo)
 -- ANCHOR_END: imports
 

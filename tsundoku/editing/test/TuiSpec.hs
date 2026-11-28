@@ -24,7 +24,7 @@ import Tsundoku.Tui.Model
 import Tsundoku.Tui.Run
 import Tsundoku.Tui.View
 
-import ShelfAnswers.TuiSearch
+import ShelfAnswers.Search.TuiSearch
 -- ANCHOR_END: imports
 
 -- ANCHOR: helpers

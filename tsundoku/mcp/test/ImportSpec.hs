@@ -35,9 +35,9 @@ import Tsundoku.Import.Types
 import Tsundoku.Isbn
 import Tsundoku.Types
 
-import ShelfAnswers.Depth
-import ShelfAnswers.Isbn13
-import ShelfAnswers.Ruby
+import ShelfAnswers.Import.Depth
+import ShelfAnswers.Import.Isbn13
+import ShelfAnswers.Import.Ruby
 -- ANCHOR_END: imports
 
 -- ANCHOR: spec

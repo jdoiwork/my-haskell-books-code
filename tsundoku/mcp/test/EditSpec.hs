@@ -37,8 +37,8 @@ import Tsundoku.TocCheck
 import Tsundoku.Types
 
 import ApiSpec (freshApp, refusedWith, send)
-import ShelfAnswers.ByHeading
-import ShelfAnswers.EditToc
+import ShelfAnswers.Toc.ByHeading
+import ShelfAnswers.Toc.EditToc
 -- ANCHOR_END: imports
 
 editSpec :: Spec

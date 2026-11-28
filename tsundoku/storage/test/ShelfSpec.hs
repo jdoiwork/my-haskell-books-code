@@ -30,9 +30,9 @@ import Hasql.Session qualified as Session
 import Hasql.Statement (preparable)
 import Pqi.Ffi qualified as Pqi
 
-import ShelfAnswers.Move
-import ShelfAnswers.Orphans
-import ShelfAnswers.Tags
+import ShelfAnswers.Store.Move
+import ShelfAnswers.Store.Orphans
+import ShelfAnswers.Store.Tags
 import ShelfContract
 import Tsundoku.Card (Card (..), ratingsOf)
 import Tsundoku.Examples

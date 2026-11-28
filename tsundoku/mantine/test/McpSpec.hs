@@ -27,8 +27,8 @@ import Tsundoku.Shelf
 import Tsundoku.Shelf.Memory (newMemoryShelf)
 import Tsundoku.Types
 
-import ShelfAnswers.TocDiff
-import ShelfAnswers.Unnoted
+import ShelfAnswers.Toc.TocDiff
+import ShelfAnswers.Api.Unnoted
 -- ANCHOR_END: imports
 
 -- ANCHOR: helpers

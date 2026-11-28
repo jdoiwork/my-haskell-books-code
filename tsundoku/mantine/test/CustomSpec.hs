@@ -29,9 +29,9 @@ import Tsundoku.Shelf.Rows (BrokenRow (..))
 import Tsundoku.Shelf.Sqlite
 import Tsundoku.Types
 
-import ShelfAnswers.OrNot
-import ShelfAnswers.Redefine
-import ShelfAnswers.Url
+import ShelfAnswers.Fields.OrNot
+import ShelfAnswers.Fields.Redefine
+import ShelfAnswers.Fields.Url
 -- ANCHOR_END: imports
 
 -- ANCHOR: spec

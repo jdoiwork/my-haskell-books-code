@@ -15,7 +15,7 @@ import Tsundoku.Rating
 import Tsundoku.Reading
 import Tsundoku.Types
 
-import ShelfAnswers.Grades
+import ShelfAnswers.Rating.Grades
 -- ANCHOR_END: imports
 
 -- ANCHOR: model

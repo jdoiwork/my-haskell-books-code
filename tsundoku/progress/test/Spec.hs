@@ -20,10 +20,10 @@ import Tsundoku.Rating
 import Tsundoku.Reading
 import Tsundoku.Types
 
-import ShelfAnswers.ColorBar
-import ShelfAnswers.FirstUnread
-import ShelfAnswers.Grades
-import ShelfAnswers.HalfRead
+import ShelfAnswers.Progress.ColorBar
+import ShelfAnswers.Progress.FirstUnread
+import ShelfAnswers.Rating.Grades
+import ShelfAnswers.Progress.HalfRead
 -- ANCHOR_END: imports
 
 -- ANCHOR: model

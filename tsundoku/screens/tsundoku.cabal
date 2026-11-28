@@ -69,32 +69,32 @@ library
                     Tsundoku.Tui.Model
                     Tsundoku.Tui.View
                     Tsundoku.Tui.Run
-                    ShelfAnswers.Podcast
-                    ShelfAnswers.Grades
-                    ShelfAnswers.LookBack
-                    ShelfAnswers.HalfRead
-                    ShelfAnswers.FirstUnread
-                    ShelfAnswers.ColorBar
-                    ShelfAnswers.Weights
-                    ShelfAnswers.Recent
-                    ShelfAnswers.ByKind
-                    ShelfAnswers.Orphans
-                    ShelfAnswers.Tags
-                    ShelfAnswers.Move
-                    ShelfAnswers.Url
-                    ShelfAnswers.Redefine
-                    ShelfAnswers.OrNot
-                    ShelfAnswers.Ruby
-                    ShelfAnswers.Depth
-                    ShelfAnswers.Isbn13
-                    ShelfAnswers.NotesOnly
-                    ShelfAnswers.Spoilers
-                    ShelfAnswers.TitlesFirst
-                    ShelfAnswers.Episodes
-                    ShelfAnswers.Paging
-                    ShelfAnswers.LiveSearch
-                    ShelfAnswers.FinishBoth
-                    ShelfAnswers.TuiSearch
+                    ShelfAnswers.Model.Podcast
+                    ShelfAnswers.Rating.Grades
+                    ShelfAnswers.Model.LookBack
+                    ShelfAnswers.Progress.HalfRead
+                    ShelfAnswers.Progress.FirstUnread
+                    ShelfAnswers.Progress.ColorBar
+                    ShelfAnswers.Rating.Weights
+                    ShelfAnswers.Rating.Recent
+                    ShelfAnswers.Rating.ByKind
+                    ShelfAnswers.Store.Orphans
+                    ShelfAnswers.Store.Tags
+                    ShelfAnswers.Store.Move
+                    ShelfAnswers.Fields.Url
+                    ShelfAnswers.Fields.Redefine
+                    ShelfAnswers.Fields.OrNot
+                    ShelfAnswers.Import.Ruby
+                    ShelfAnswers.Import.Depth
+                    ShelfAnswers.Import.Isbn13
+                    ShelfAnswers.Search.NotesOnly
+                    ShelfAnswers.Search.Spoilers
+                    ShelfAnswers.Search.TitlesFirst
+                    ShelfAnswers.Api.Episodes
+                    ShelfAnswers.Api.Paging
+                    ShelfAnswers.Search.LiveSearch
+                    ShelfAnswers.Progress.FinishBoth
+                    ShelfAnswers.Search.TuiSearch
   hs-source-dirs:   src answers
   -- ANCHOR: deps
   -- unicode-show: to show Japanese as it is in GHCi (uprint)
