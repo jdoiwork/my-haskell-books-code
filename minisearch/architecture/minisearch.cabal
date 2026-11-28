@@ -17,24 +17,24 @@ common shared
 library
   import:           shared
   exposed-modules:  MiniSearch.Types
-                    MiniSearch.Tokenize
-                    MiniSearch.Index
-                    MiniSearch.Search
+                    MiniSearch.Text.Tokenize
+                    MiniSearch.Engine.Index
+                    MiniSearch.Engine.Search
                     MiniSearch.Samples
-                    MiniSearch.Load
-                    MiniSearch.Store
-                    MiniSearch.Snippet
-                    MiniSearch.Report
-                    MiniSearch.Cli
-                    MiniSearch.Query
-                    MiniSearch.Api
-                    MiniSearch.Corpus
-                    MiniSearch.Naive
-                    MiniSearch.Live
-                    MiniSearch.Bigram
-                    MiniSearch.Tokenizer
-                    MiniSearch.Config
-                    MiniSearch.Number
+                    MiniSearch.Files.Load
+                    MiniSearch.Files.Store
+                    MiniSearch.Text.Snippet
+                    MiniSearch.Command.Report
+                    MiniSearch.Command.Cli
+                    MiniSearch.Server.Query
+                    MiniSearch.Server.Api
+                    MiniSearch.Measure.Corpus
+                    MiniSearch.Measure.Naive
+                    MiniSearch.Server.Live
+                    MiniSearch.Text.Bigram
+                    MiniSearch.Text.Tokenizer
+                    MiniSearch.Server.Config
+                    MiniSearch.Command.Number
                     MiniSearch.Answers
   hs-source-dirs:   src answers
   build-depends:

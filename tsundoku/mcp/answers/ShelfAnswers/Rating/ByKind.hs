@@ -9,7 +9,7 @@ module ShelfAnswers.Rating.ByKind
   ) where
 
 import Tsundoku.Card
-import Tsundoku.Ranking
+import Tsundoku.Rating.Ranking
 import Tsundoku.Types (Contents (..), Work (..))
 -- ANCHOR_END: head
 

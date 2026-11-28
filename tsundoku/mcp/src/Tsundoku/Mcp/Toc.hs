@@ -38,10 +38,10 @@ import Numeric (showHex)
 import Data.Aeson
 
 import Tsundoku.Card (Card (..), checkWork)
-import Tsundoku.Form (explain)
+import Tsundoku.Custom.Form (explain)
 import Tsundoku.Import.Types (fromStarts)
-import Tsundoku.Outline (outline)
-import Tsundoku.TocCheck (explainToc, maxDepth, maxItems, shapeProblems)
+import Tsundoku.Toc.Check (explainToc, maxDepth, maxItems, shapeProblems)
+import Tsundoku.Toc.Outline (outline)
 import Tsundoku.Types
 -- ANCHOR_END: header
 
@@ -94,9 +94,9 @@ oneLine = T.map (\c -> if isControl c then ' ' else c)
 -- ANCHOR: problems
 -- 🔍 Every problem of the tree, all at once (not only the first), so
 --    that the AI can fix them in one go. The shape is checked as every
---    table is (TocCheck); the pages only here.
+--    table is (Toc.Check); the pages only here.
 -- 木のまずいところを、全部いっぺんに（最初の1つだけでなく）。AI が
--- 一度に直せるように。形は、どの目次とも同じように確かめ（TocCheck）、
+-- 一度に直せるように。形は、どの目次とも同じように確かめ（Toc.Check）、
 -- ページはここだけで確かめる
 tocProblems :: TocDraft -> [TocProblem]
 tocProblems d

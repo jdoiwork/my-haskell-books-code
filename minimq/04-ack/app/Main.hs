@@ -1,7 +1,7 @@
 -- | The minimq server. / minimq のサーバー
 module Main (main) where
 
-import MiniMq.Server
+import MiniMq.Net.Server
 
 main :: IO ()
 main = do

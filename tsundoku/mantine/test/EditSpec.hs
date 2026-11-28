@@ -28,12 +28,12 @@ import Test.Hspec.Wai hiding (pending)
 import Test.Hspec.Wai.JSON (json)
 
 import Tsundoku.Api.Json
-import Tsundoku.Shelf (Shelf (..), WorkWindow (..))
-import Tsundoku.Shelf.Memory (newMemoryShelf)
 import Tsundoku.Card
 import Tsundoku.Examples
 import Tsundoku.Rating (score)
-import Tsundoku.TocCheck
+import Tsundoku.Shelf (Shelf (..), WorkWindow (..))
+import Tsundoku.Shelf.Memory (newMemoryShelf)
+import Tsundoku.Toc.Check
 import Tsundoku.Types
 
 import ApiSpec (freshApp, refusedWith, send)

@@ -30,7 +30,7 @@ import Servant.Server.Generic (AsServer)
 
 import Tsundoku.Api.Json
 import Tsundoku.Api.Routes
-import Tsundoku.Form (explain, formFor)
+import Tsundoku.Custom.Form (explain, formFor)
 import Tsundoku.Rating (score)
 import Tsundoku.Shelf
 import Tsundoku.Types

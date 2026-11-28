@@ -27,12 +27,12 @@ import Tsundoku.Card (Card (..))
 import Tsundoku.Examples
 import Tsundoku.Import
 import Tsundoku.Import.Epub
+import Tsundoku.Import.Isbn
 import Tsundoku.Import.Narou
 import Tsundoku.Import.OpenBd
 import Tsundoku.Import.Pdf
 import Tsundoku.Import.Sample
 import Tsundoku.Import.Types
-import Tsundoku.Isbn
 import Tsundoku.Types
 
 import ShelfAnswers.Import.Depth

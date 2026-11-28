@@ -6,9 +6,9 @@ import qualified Data.Text as T
 import Test.Hspec
 import Test.QuickCheck
 
-import MiniMq.Broker
+import MiniMq.Core.Broker
+import MiniMq.Core.Routing
 import MiniMq.Examples
-import MiniMq.Routing
 import MiniMq.Types
 import MqAnswers
 

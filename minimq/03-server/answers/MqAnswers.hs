@@ -9,10 +9,10 @@ module MqAnswers
 import Control.Monad (replicateM)
 import qualified Data.Text as T
 
-import MiniMq.Client
-import MiniMq.Protocol
+import MiniMq.Net.Client
+import MiniMq.Net.Protocol
+import MiniMq.Net.Wire
 import MiniMq.Types
-import MiniMq.Wire
 
 -- ANCHOR: publishMany
 -- 🚚 Step 2: send every letter first, then read every answer. The

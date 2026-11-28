@@ -41,7 +41,7 @@ import Servant.Server.Generic (AsServer)
 import Tsundoku.Api.Json
 import Tsundoku.Api.Server (Clock, shelfApp, verdict)
 import Tsundoku.Card (Card)
-import Tsundoku.Form (explain, formFor)
+import Tsundoku.Custom.Form (explain, formFor)
 import Tsundoku.Html.Parts
 import Tsundoku.Html.Routes
 import Tsundoku.Html.Static (staticFiles)

@@ -24,10 +24,10 @@ library
                     ShelfAnswers.Progress.FirstUnread
                     ShelfAnswers.Progress.HalfRead
                     ShelfAnswers.Rating.Grades
-                    Tsundoku.Bar
                     Tsundoku.Card
                     Tsundoku.Examples
                     Tsundoku.Progress
+                    Tsundoku.Progress.Bar
                     Tsundoku.Rating
                     Tsundoku.Reading
                     Tsundoku.Types

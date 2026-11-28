@@ -6,7 +6,7 @@ module ShelfAnswers.Import.Isbn13 (toIsbn13) where
 
 import Data.Text qualified as T
 
-import Tsundoku.Isbn
+import Tsundoku.Import.Isbn
 -- ANCHOR_END: head
 
 -- ANCHOR: isbn13

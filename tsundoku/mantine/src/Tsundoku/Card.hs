@@ -53,7 +53,7 @@ import Tsundoku.Custom (findFlow, nextStates, readFields)
 import Tsundoku.Progress (growWith)
 import Tsundoku.Rating (Score)
 import Tsundoku.Reading (advance)
-import Tsundoku.TocCheck (newProblems)
+import Tsundoku.Toc.Check (newProblems)
 import Tsundoku.Types
 -- ANCHOR_END: header
 
@@ -264,10 +264,10 @@ sizeLimit :: Int
 sizeLimit = 1000000
 
 -- 🚪 A work that came from outside: it needs a title (not too long),
---    its table must have a good shape (TocCheck: every problem at
+--    its table must have a good shape (Toc.Check: every problem at
 --    once), and no amount may be below zero.
 -- 外から来た作品を確かめる：題があって（長すぎず）、目次の形がよく
--- （TocCheck。まずい所は全部いっぺんに）、どの量もマイナスでないこと
+-- （Toc.Check。まずい所は全部いっぺんに）、どの量もマイナスでないこと
 checkWork :: Work -> Checked Work
 checkWork = checkWorkAllowing []
 

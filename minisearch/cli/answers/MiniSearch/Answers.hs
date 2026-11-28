@@ -23,8 +23,8 @@ import Options.Applicative (ReadM, eitherReader)
 import System.Directory (doesFileExist, listDirectory)
 import System.FilePath (takeExtension, (</>))
 
-import MiniSearch.Cli (wholeNumber)
-import MiniSearch.Load (toDocument)
+import MiniSearch.Command.Cli (wholeNumber)
+import MiniSearch.Files.Load (toDocument)
 import MiniSearch.Types
 -- ANCHOR_END: head
 

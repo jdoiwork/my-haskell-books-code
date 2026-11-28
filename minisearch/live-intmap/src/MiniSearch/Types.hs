@@ -19,8 +19,8 @@ import Data.Aeson (FromJSON (..), FromJSONKey, ToJSON (..), ToJSONKey)
 import Data.Binary (Binary)
 import Data.Map (Map)
 import MiniSearch.Types.DocId
-import MiniSearch.DocMap (DocMap)
-import qualified MiniSearch.DocMap as DM
+import MiniSearch.Types.DocMap (DocMap)
+import qualified MiniSearch.Types.DocMap as DM
 import qualified Data.Map.Strict as Map
 import Data.Text (Text)
 import GHC.Generics (Generic)

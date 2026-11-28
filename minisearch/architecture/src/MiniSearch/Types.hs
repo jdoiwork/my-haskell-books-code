@@ -31,10 +31,10 @@ import Text.Printf (printf)
 -- ANCHOR: document
 -- ANCHOR: docid
 -- 🔢 The id of a document: the first 8 bytes (64 bits) of a hash of
---    its file (MiniSearch.Load), as a number. Not just a Word64:
+--    its file (MiniSearch.Files.Load), as a number. Not just a Word64:
 --    a DocId can never be mixed up with a count or a score.
 -- 文書の番号：ファイルのハッシュ値の頭の8バイト（64ビット）を、
--- 数にしたもの（MiniSearch.Load）。ただの Word64 ではない：
+-- 数にしたもの（MiniSearch.Files.Load）。ただの Word64 ではない：
 -- 個数や点数と、取りちがえることがない
 newtype DocId = DocId Word64
   deriving stock    (Eq, Ord, Show)

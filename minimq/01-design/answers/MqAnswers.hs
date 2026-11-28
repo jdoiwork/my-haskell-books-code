@@ -7,7 +7,7 @@ module MqAnswers
   , purge
   ) where
 
-import MiniMq.Broker
+import MiniMq.Core.Broker
 import MiniMq.Types
 -- ANCHOR_END: head
 

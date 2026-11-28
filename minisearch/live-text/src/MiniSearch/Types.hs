@@ -24,10 +24,10 @@ import GHC.Generics (Generic)
 -- ANCHOR: document
 -- ANCHOR: docid
 -- 🔢 The id of a document: 12 hex digits from a hash of its file
---    (MiniSearch.Load). Not just a Text: a DocId can never be mixed
+--    (MiniSearch.Files.Load). Not just a Text: a DocId can never be mixed
 --    up with a title or a word.
 -- 文書の番号：ファイルのハッシュ値から作った、16進の12文字
--- （MiniSearch.Load）。ただの Text ではない：
+-- （MiniSearch.Files.Load）。ただの Text ではない：
 -- 題や単語と、取りちがえることがない
 newtype DocId = DocId Text
   deriving stock    (Eq, Ord, Show)

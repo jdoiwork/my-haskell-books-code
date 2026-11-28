@@ -6,11 +6,11 @@ import System.Timeout (timeout)
 import Test.Hspec
 import Test.QuickCheck
 
-import MiniMq.Broker
-import MiniMq.Client
+import MiniMq.Core.Broker
 import MiniMq.Examples
-import MiniMq.Protocol
-import MiniMq.Server
+import MiniMq.Net.Client
+import MiniMq.Net.Protocol
+import MiniMq.Net.Server
 import MiniMq.Types
 import MqAnswers
 

@@ -3,8 +3,8 @@
 module Main (main) where
 
 -- ANCHOR: main
-import MiniMq.Server
-import MiniMq.Supervisor
+import MiniMq.Net.Server
+import MiniMq.Team.Supervisor
 
 main :: IO ()
 main = do

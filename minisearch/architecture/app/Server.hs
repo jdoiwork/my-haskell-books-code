@@ -12,11 +12,11 @@ import Network.Wai.Handler.Warp
 import System.Environment (getEnvironment)
 import System.Exit (die)
 
-import MiniSearch.Api (app)
-import MiniSearch.Config
-import MiniSearch.Live (newLive)
-import MiniSearch.Load (readDocuments)
-import MiniSearch.Tokenizer (tokenizerName)
+import MiniSearch.Files.Load (readDocuments)
+import MiniSearch.Server.Api (app)
+import MiniSearch.Server.Config
+import MiniSearch.Server.Live (newLive)
+import MiniSearch.Text.Tokenizer (tokenizerName)
 
 main :: IO ()
 main = do

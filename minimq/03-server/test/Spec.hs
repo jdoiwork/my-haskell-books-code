@@ -15,11 +15,11 @@ import System.Timeout (timeout)
 import Test.Hspec
 import Test.QuickCheck
 
-import MiniMq.Client
-import MiniMq.Protocol
-import MiniMq.Server
+import MiniMq.Net.Client
+import MiniMq.Net.Protocol
+import MiniMq.Net.Server
+import MiniMq.Net.Wire
 import MiniMq.Types
-import MiniMq.Wire
 import MqAnswers
 
 -- 🎲 Random requests and responses. Bodies may hold spaces, newlines

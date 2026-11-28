@@ -19,13 +19,13 @@ import System.Environment (getArgs)
 import Text.Read (readMaybe)
 import Text.Printf (printf)
 
-import MiniSearch.Corpus (corpus, queries)
-import MiniSearch.Index
+import MiniSearch.Engine.Index
   (addDocument, buildIndex, buildIndexParallel, emptyIndex)
-import MiniSearch.Naive (buildIndexNaive, searchNaive)
-import MiniSearch.Search (search)
-import MiniSearch.Store (loadIndex, saveIndex)
-import MiniSearch.Tokenizer (english)
+import MiniSearch.Engine.Search (search)
+import MiniSearch.Files.Store (loadIndex, saveIndex)
+import MiniSearch.Measure.Corpus (corpus, queries)
+import MiniSearch.Measure.Naive (buildIndexNaive, searchNaive)
+import MiniSearch.Text.Tokenizer (english)
 import System.Directory (getFileSize, getTemporaryDirectory)
 import System.FilePath ((</>))
 import MiniSearch.Types

@@ -7,8 +7,8 @@ module ShelfAnswers.Progress.ColorBar
 
 import Data.Text (Text)
 
-import Tsundoku.Bar (bar)
 import Tsundoku.Progress (Progress, percent)
+import Tsundoku.Progress.Bar (bar)
 import Tsundoku.Types (Amount)
 -- ANCHOR_END: head
 

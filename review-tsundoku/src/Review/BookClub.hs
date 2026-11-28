@@ -24,10 +24,10 @@ import Data.Text qualified as T
 import Data.Tree (flatten)
 import Graphics.Text.Width (safeWcswidth)
 
-import Tsundoku.Bar (cardSummary)
 import Tsundoku.Card (Card (..), addNote)
 import Tsundoku.Examples (dragonCard, finishedDragon, onDay, surely)
 import Tsundoku.Progress (finishedIn)
+import Tsundoku.Progress.Bar (cardSummary)
 import Tsundoku.Review (Seen (..), seenNotes)
 import Tsundoku.Shelf.Rows (toPlain)
 import Tsundoku.Tui.View (padTo)

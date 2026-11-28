@@ -35,7 +35,7 @@ import Tsundoku.Api.Json
 import Tsundoku.Api.Routes
 import Tsundoku.Api.Site
 import Tsundoku.Card (Card (..))
-import Tsundoku.Form (explain, formFor)
+import Tsundoku.Custom.Form (explain, formFor)
 import Tsundoku.Rating (score)
 import Tsundoku.Shelf
 import Tsundoku.Types

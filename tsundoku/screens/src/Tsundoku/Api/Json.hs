@@ -64,7 +64,7 @@ import Data.Aeson (FromJSON, ToJSON, defaultOptions)
 import Data.Aeson.TypeScript.TH (deriveTypeScript)
 
 import Tsundoku.Card (Card (..))
-import Tsundoku.Form (FormRow (..), Widget (..))
+import Tsundoku.Custom.Form (FormRow (..), Widget (..))
 import Tsundoku.Progress (Progress (..), finishedIn, percent, progressOf)
 import Tsundoku.Rating (scoreValue)
 import Tsundoku.Reading (allowed)
@@ -208,8 +208,8 @@ data FormField = FormField
   deriving stock    (Show, Eq, Generic)
   deriving anyclass (ToJSON, FromJSON)
 
--- 🎛️ A row of Tsundoku.Form, onto the wire. Each widget has its word.
--- Tsundoku.Form の行を、線の上へ。描くものごとに言葉がある
+-- 🎛️ A row of Tsundoku.Custom.Form, onto the wire. Each widget has its word.
+-- Tsundoku.Custom.Form の行を、線の上へ。描くものごとに言葉がある
 formField :: FormRow -> FormField
 formField row = case row.widget of
   TextBox    -> as "text"   []

@@ -8,10 +8,10 @@ import Test.Hspec
 import Test.QuickCheck
 
 import MiniSearch.Answers
-import MiniSearch.Index
+import MiniSearch.Engine.Index
+import MiniSearch.Engine.Search
 import MiniSearch.Samples
-import MiniSearch.Search
-import MiniSearch.Tokenize
+import MiniSearch.Text.Tokenize
 import MiniSearch.Types
 -- ANCHOR_END: head
 

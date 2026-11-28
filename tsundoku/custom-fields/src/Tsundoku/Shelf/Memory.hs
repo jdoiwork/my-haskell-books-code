@@ -17,7 +17,7 @@ import Data.Traversable (mapAccumL)
 import Tsundoku.Card qualified as Card
 import Tsundoku.Card (Card (..), newCard)
 import Tsundoku.Custom qualified as Custom
-import Tsundoku.Query (search)
+import Tsundoku.Custom.Query (search)
 import Tsundoku.Shelf
 import Tsundoku.Types
 -- ANCHOR_END: header

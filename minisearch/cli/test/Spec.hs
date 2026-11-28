@@ -15,15 +15,15 @@ import System.FilePath ((</>))
 import System.IO.Temp (withSystemTempDirectory)
 
 import MiniSearch.Answers
-import MiniSearch.Cli
-import MiniSearch.Index
-import MiniSearch.Load
-import MiniSearch.Report
+import MiniSearch.Command.Cli
+import MiniSearch.Command.Report
+import MiniSearch.Engine.Index
+import MiniSearch.Engine.Search
+import MiniSearch.Files.Load
+import MiniSearch.Files.Store
 import MiniSearch.Samples
-import MiniSearch.Search
-import MiniSearch.Snippet
-import MiniSearch.Store
-import MiniSearch.Tokenize
+import MiniSearch.Text.Snippet
+import MiniSearch.Text.Tokenize
 import MiniSearch.Types
 -- ANCHOR_END: head
 

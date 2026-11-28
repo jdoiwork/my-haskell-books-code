@@ -17,7 +17,7 @@ import qualified Data.ByteString.Lazy as BL
 import Data.List (insertBy)
 import Data.Ord (Down (..), comparing)
 
-import MiniSearch.Store (replaceFile)
+import MiniSearch.Files.Store (replaceFile)
 import MiniSearch.Types
 -- ANCHOR_END: head
 

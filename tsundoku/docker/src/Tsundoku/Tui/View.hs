@@ -30,9 +30,9 @@ import Graphics.Text.Width (safeWcswidth)
 import Graphics.Vty qualified as Vty
 
 import Tsundoku.Api.Json
-import Tsundoku.Labels (eventLabel, stateLabel)
 import Tsundoku.Rating (RatingStyle (..), score)
 import Tsundoku.Rating qualified as Rating
+import Tsundoku.Reading.Labels (eventLabel, stateLabel)
 import Tsundoku.Tui.Model
 -- ANCHOR_END: header
 

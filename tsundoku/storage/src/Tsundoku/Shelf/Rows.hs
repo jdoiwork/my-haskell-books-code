@@ -24,8 +24,8 @@ import Data.Text qualified as T
 import Data.Time (Day, UTCTime)
 
 import Tsundoku.Card
-import Tsundoku.Outline (fromOutline)
 import Tsundoku.Rating (score)
+import Tsundoku.Toc.Outline (fromOutline)
 import Tsundoku.Types
 -- ANCHOR_END: header
 

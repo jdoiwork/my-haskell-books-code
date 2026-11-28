@@ -15,12 +15,12 @@ import System.Timeout (timeout)
 import Test.Hspec
 import Test.QuickCheck hiding (replay)
 
-import MiniMq.Broker
-import MiniMq.Client
+import MiniMq.Core.Broker
+import MiniMq.Core.Journal
 import MiniMq.Examples
-import MiniMq.Journal
-import MiniMq.Protocol
-import MiniMq.Server
+import MiniMq.Net.Client
+import MiniMq.Net.Protocol
+import MiniMq.Net.Server
 import MiniMq.Types
 import MqAnswers
 

@@ -20,10 +20,10 @@ import Test.QuickCheck
 
 import Tsundoku.Card
 import Tsundoku.Custom
+import Tsundoku.Custom.Field
+import Tsundoku.Custom.Form
+import Tsundoku.Custom.Query
 import Tsundoku.Examples
-import Tsundoku.Field
-import Tsundoku.Form
-import Tsundoku.Query
 import Tsundoku.Shelf
 import Tsundoku.Shelf.Rows (BrokenRow (..))
 import Tsundoku.Shelf.Sqlite

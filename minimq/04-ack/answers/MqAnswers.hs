@@ -11,7 +11,7 @@ import qualified Data.Set as Set
 import Data.Set (Set)
 import Data.Text (Text)
 
-import MiniMq.Broker
+import MiniMq.Core.Broker
 import MiniMq.Types
 
 -- ANCHOR: onlyOnce

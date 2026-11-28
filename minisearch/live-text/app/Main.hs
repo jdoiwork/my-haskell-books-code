@@ -7,12 +7,12 @@ import qualified Data.Text.IO as TIO
 import Options.Applicative (execParser)
 import System.Exit (die)
 
-import MiniSearch.Cli
-import MiniSearch.Index (buildIndex)
-import MiniSearch.Load (readDocuments)
-import MiniSearch.Report (formatResults)
-import MiniSearch.Search (search)
-import MiniSearch.Store (loadIndex, saveIndex)
+import MiniSearch.Command.Cli
+import MiniSearch.Command.Report (formatResults)
+import MiniSearch.Engine.Index (buildIndex)
+import MiniSearch.Engine.Search (search)
+import MiniSearch.Files.Load (readDocuments)
+import MiniSearch.Files.Store (loadIndex, saveIndex)
 
 main :: IO ()
 main = do

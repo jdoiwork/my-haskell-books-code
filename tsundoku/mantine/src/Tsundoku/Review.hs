@@ -48,13 +48,13 @@ import Data.Text qualified as T
 import Data.Time (Day, toGregorian)
 import Data.Time.Format.ISO8601 (iso8601Show)
 
-import Tsundoku.Bar (showAmount)
 import Tsundoku.Card (Card (..), ratingsOf)
-import Tsundoku.Labels (stateLabel)
 import Tsundoku.Progress (finishBy, finishedIn, lastWeek, perDay, progressOf,
                           remaining, streak)
-import Tsundoku.Ranking (bayesian, shelfPrior, tally)
+import Tsundoku.Progress.Bar (showAmount)
 import Tsundoku.Rating (RatingStyle (..), render, scoreValue)
+import Tsundoku.Rating.Ranking (bayesian, shelfPrior, tally)
+import Tsundoku.Reading.Labels (stateLabel)
 import Tsundoku.Search (trailTo)
 import Tsundoku.Shelf.Rows (toPlain)
 import Tsundoku.Types

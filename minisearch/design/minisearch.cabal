@@ -16,9 +16,9 @@ common shared
 library
   import:           shared
   exposed-modules:  MiniSearch.Types
-                    MiniSearch.Tokenize
-                    MiniSearch.Index
-                    MiniSearch.Search
+                    MiniSearch.Text.Tokenize
+                    MiniSearch.Engine.Index
+                    MiniSearch.Engine.Search
                     MiniSearch.Samples
                     MiniSearch.Answers
   hs-source-dirs:   src answers

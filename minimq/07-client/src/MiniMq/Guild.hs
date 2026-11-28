@@ -18,7 +18,7 @@ import Data.Aeson (FromJSON, ToJSON)
 import Data.Text (Text)
 import GHC.Generics (Generic)
 
-import MiniMq.Typed
+import MiniMq.Net.Typed
 import MiniMq.Types
 -- ANCHOR_END: header
 

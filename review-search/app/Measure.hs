@@ -10,8 +10,8 @@ import qualified Data.Text as T
 import GHC.Clock (getMonotonicTime)
 import Text.Printf (printf)
 
-import MiniSearch.Corpus (corpus, wordAt)
-import MiniSearch.Index (buildIndex)
+import MiniSearch.Engine.Index (buildIndex)
+import MiniSearch.Measure.Corpus (corpus, wordAt)
 import MiniSearch.Types
 import Review.Suggest (suggest, suggestNaive)
 

@@ -10,8 +10,8 @@ import Network.Wai.Handler.Warp
 import System.Environment (lookupEnv)
 import System.Exit (die)
 
-import MiniSearch.Api (app)
-import MiniSearch.Store (loadIndex)
+import MiniSearch.Files.Store (loadIndex)
+import MiniSearch.Server.Api (app)
 
 main :: IO ()
 main = do

@@ -25,15 +25,15 @@ common shared
 library
   import:           shared
   exposed-modules:  MiniMq.Types
-                    MiniMq.Routing
-                    MiniMq.Broker
+                    MiniMq.Core.Routing
+                    MiniMq.Core.Broker
                     MiniMq.Examples
-                    MiniMq.Wire
-                    MiniMq.Protocol
-                    MiniMq.Server
-                    MiniMq.Client
-                    MiniMq.Supervisor
-                    MiniMq.Worker
+                    MiniMq.Net.Wire
+                    MiniMq.Net.Protocol
+                    MiniMq.Net.Server
+                    MiniMq.Net.Client
+                    MiniMq.Team.Supervisor
+                    MiniMq.Team.Worker
                     MqAnswers
   hs-source-dirs:   src answers
 -- ANCHOR_END: library

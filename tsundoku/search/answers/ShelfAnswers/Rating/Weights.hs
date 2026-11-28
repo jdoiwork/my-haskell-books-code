@@ -9,7 +9,7 @@ module ShelfAnswers.Rating.Weights
 import Data.Text (Text)
 
 import Tsundoku.Card
-import Tsundoku.Ranking
+import Tsundoku.Rating.Ranking
 import Tsundoku.Types (Work (..))
 -- ANCHOR_END: head
 

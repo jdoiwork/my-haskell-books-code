@@ -18,11 +18,11 @@ import Data.Text (Text)
 import GHC.Generics (Generic)
 import Servant
 
-import MiniSearch.Api (HitView (..))
-import MiniSearch.Live
-import MiniSearch.Query
-import MiniSearch.Search (searchTokens)
-import MiniSearch.Tokenizer (Tokenizer (..))
+import MiniSearch.Engine.Search (searchTokens)
+import MiniSearch.Server.Api (HitView (..))
+import MiniSearch.Server.Live
+import MiniSearch.Server.Query
+import MiniSearch.Text.Tokenizer (Tokenizer (..))
 import MiniSearch.Types
 import Review.Suggest (Answer (..), answer)
 

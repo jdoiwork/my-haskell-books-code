@@ -27,13 +27,13 @@ library
                     ShelfAnswers.Rating.Grades
                     ShelfAnswers.Rating.Recent
                     ShelfAnswers.Rating.Weights
-                    Tsundoku.Bar
                     Tsundoku.Card
-                    Tsundoku.Chart
                     Tsundoku.Examples
                     Tsundoku.Progress
-                    Tsundoku.Ranking
+                    Tsundoku.Progress.Bar
                     Tsundoku.Rating
+                    Tsundoku.Rating.Chart
+                    Tsundoku.Rating.Ranking
                     Tsundoku.Reading
                     Tsundoku.Types
   hs-source-dirs:   src answers

@@ -50,9 +50,9 @@ import Data.Scientific (toBoundedInteger)
 
 import Tsundoku.Card
 import Tsundoku.Custom (emptySchema, findAttr, readValue, showValue)
-import Tsundoku.Outline (fromOutline)
 import Tsundoku.Rating (score)
 import Tsundoku.Search (Place (..))
+import Tsundoku.Toc.Outline (fromOutline)
 import Tsundoku.Types
 -- ANCHOR_END: header
 

@@ -36,8 +36,8 @@ import Data.Aeson.Types (Parser, parseEither)
 import Network.HTTP.Client (Manager)
 
 import Tsundoku.Import.Http (getUrl)
+import Tsundoku.Import.Isbn (Isbn, isbnText)
 import Tsundoku.Import.Types
-import Tsundoku.Isbn (Isbn, isbnText)
 import Tsundoku.Types (Pages (..))
 -- ANCHOR_END: header
 

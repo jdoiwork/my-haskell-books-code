@@ -17,8 +17,8 @@ import Data.Ord (Down (..))
 import Data.Text (Text)
 import qualified Data.Text as T
 
-import MiniSearch.Search (search)
-import MiniSearch.Tokenizer (Tokenizer (..), english)
+import MiniSearch.Engine.Search (search)
+import MiniSearch.Text.Tokenizer (Tokenizer (..), english)
 import MiniSearch.Types
 -- ANCHOR_END: head
 

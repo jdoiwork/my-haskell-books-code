@@ -18,26 +18,26 @@ import Data.List (isPrefixOf, sort)
 import qualified Data.Map as Map
 import qualified Data.Text.IO as TIO
 import System.Directory (listDirectory)
-import System.FilePath (takeBaseName, (</>))
+import System.FilePath ((</>))
 import System.IO.Temp (withSystemTempDirectory)
 
 import MiniSearch.Answers
-import MiniSearch.Api
-import MiniSearch.Bigram
-import MiniSearch.Config
-import MiniSearch.Cli
-import MiniSearch.Index
-import MiniSearch.Live
-import MiniSearch.Load
-import MiniSearch.Naive
-import MiniSearch.Query
-import MiniSearch.Report
+import MiniSearch.Command.Cli
+import MiniSearch.Command.Report
+import MiniSearch.Engine.Index
+import MiniSearch.Engine.Search
+import MiniSearch.Files.Load
+import MiniSearch.Files.Store
+import MiniSearch.Measure.Naive
 import MiniSearch.Samples
-import MiniSearch.Search
-import MiniSearch.Snippet
-import MiniSearch.Store
-import MiniSearch.Tokenize
-import MiniSearch.Tokenizer
+import MiniSearch.Server.Api
+import MiniSearch.Server.Config
+import MiniSearch.Server.Live
+import MiniSearch.Server.Query
+import MiniSearch.Text.Bigram
+import MiniSearch.Text.Snippet
+import MiniSearch.Text.Tokenize
+import MiniSearch.Text.Tokenizer
 import MiniSearch.Types
 
 vocabulary :: [T.Text]
@@ -73,11 +73,21 @@ parseArgs args =
 -- ANCHOR: archhelpers
 -- 🏛️ The pure core: these modules must not touch the outside world.
 -- 純粋な核：このモジュールたちは、外の世界に触れてはいけない
+coreNames :: [String]
+coreNames =
+  map ("MiniSearch." <>)
+    [ "Types", "Text.Tokenize", "Text.Bigram", "Text.Tokenizer"
+    , "Engine.Index", "Engine.Search", "Text.Snippet", "Server.Query"
+    , "Command.Report", "Server.Config", "Command.Number" ]
+
+-- 📂 Their files: each dot of the name becomes a slash
+--    (MiniSearch.Text.Tokenize is src/MiniSearch/Text/Tokenize.hs).
+-- それぞれのファイル（名前の . を / にする）
 coreModules :: [FilePath]
-coreModules =
-  map (\m -> "src/MiniSearch/" <> m <> ".hs")
-    [ "Types", "Tokenize", "Bigram", "Tokenizer", "Index", "Search"
-    , "Snippet", "Query", "Report", "Config", "Number" ]
+coreModules = [ "src/" <> map slash m <> ".hs" | m <- coreNames ]
+  where
+    slash '.' = '/'
+    slash c   = c
 
 -- 🚫 Modules that touch files, threads, or the network.
 -- ファイル、スレッド、ネットワークに触れるモジュール
@@ -100,8 +110,7 @@ importsOutside = importsAnyOf outsideModules
 importsShell :: FilePath -> IO [String]
 importsShell path = do
   ours <- importsAnyOf ["MiniSearch."] path
-  let coreNames = [ "MiniSearch." <> takeBaseName m | m <- coreModules ]
-      name l    = drop 2 (dropWhile (/= ':') l)
+  let name l = drop 2 (dropWhile (/= ':') l)
   pure [ l | l <- ours, name l `notElem` coreNames ]
 
 importsAnyOf :: [String] -> FilePath -> IO [String]

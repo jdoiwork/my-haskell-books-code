@@ -17,8 +17,8 @@ import System.Exit (die, exitFailure)
 import System.IO (hSetEncoding, stderr, stdout, utf8)
 
 import Tsundoku.Card (Card (..))
+import Tsundoku.Custom.Form (explain)
 import Tsundoku.Examples
-import Tsundoku.Form (explain)
 import Tsundoku.Rating
 import Tsundoku.Shelf
 import Tsundoku.Shelf.Config

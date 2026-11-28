@@ -10,7 +10,7 @@ import qualified Data.Text as T
 import Text.Read (readMaybe)
 
 import MiniMq.Guild
-import MiniMq.Typed
+import MiniMq.Net.Typed
 
 -- ANCHOR: lineQuest
 -- 📝 Step 2: a quest as one short line, "Slay a slime;30".

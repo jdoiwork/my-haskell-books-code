@@ -11,7 +11,7 @@ import Control.Monad (when)
 import Data.IORef
 import Data.Text (Text)
 
-import MiniMq.Supervisor
+import MiniMq.Team.Supervisor
 
 -- ANCHOR: announced
 -- 📣 Step 2: a child that says its name every time it starts. A child is

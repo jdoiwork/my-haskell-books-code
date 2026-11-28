@@ -9,14 +9,14 @@ import qualified Data.Text.IO as TIO
 import Options.Applicative (execParser)
 import System.Exit (die)
 
-import MiniSearch.Cli
+import MiniSearch.Command.Cli
 
-import MiniSearch.Index (buildIndexWith)
-import MiniSearch.Load (readDocuments)
-import MiniSearch.Report (formatResults)
-import MiniSearch.Search (searchWith)
-import MiniSearch.Store (loadIndex, saveIndex)
-import MiniSearch.Tokenizer (tokenizerByName)
+import MiniSearch.Command.Report (formatResults)
+import MiniSearch.Engine.Index (buildIndexWith)
+import MiniSearch.Engine.Search (searchWith)
+import MiniSearch.Files.Load (readDocuments)
+import MiniSearch.Files.Store (loadIndex, saveIndex)
+import MiniSearch.Text.Tokenizer (tokenizerByName)
 -- ANCHOR_END: head
 
 main :: IO ()

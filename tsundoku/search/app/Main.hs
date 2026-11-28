@@ -23,21 +23,21 @@ import System.IO (hSetEncoding, stderr, stdout, utf8)
 -- openBD となろう小説API のための HTTPS
 import Network.HTTP.Client.TLS (newTlsManager)
 
-import Tsundoku.Bar (cardSummary, showAmount)
 import Tsundoku.Card (Card (..))
+import Tsundoku.Custom.Form (explain)
 import Tsundoku.Examples
-import Tsundoku.Form (explain)
 import Tsundoku.Import
+import Tsundoku.Import.Isbn
 import Tsundoku.Import.Narou
 import Tsundoku.Import.OpenBd
 import Tsundoku.Import.Sample
 import Tsundoku.Import.Types
-import Tsundoku.Isbn
-import Tsundoku.Outline (outline)
+import Tsundoku.Progress.Bar (cardSummary, showAmount)
 import Tsundoku.Rating
 import Tsundoku.Search
 import Tsundoku.Shelf
 import Tsundoku.Shelf.Config
+import Tsundoku.Toc.Outline (outline)
 import Tsundoku.Types
 -- ANCHOR_END: imports
 

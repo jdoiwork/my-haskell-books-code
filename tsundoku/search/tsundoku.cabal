@@ -40,27 +40,27 @@ library
                     ShelfAnswers.Store.Move
                     ShelfAnswers.Store.Orphans
                     ShelfAnswers.Store.Tags
-                    Tsundoku.Bar
                     Tsundoku.Card
-                    Tsundoku.Chart
                     Tsundoku.Custom
+                    Tsundoku.Custom.Field
+                    Tsundoku.Custom.Form
+                    Tsundoku.Custom.Query
+                    Tsundoku.Custom.Validation
                     Tsundoku.Examples
-                    Tsundoku.Field
-                    Tsundoku.Form
                     Tsundoku.Import
                     Tsundoku.Import.Epub
                     Tsundoku.Import.Http
+                    Tsundoku.Import.Isbn
                     Tsundoku.Import.Narou
                     Tsundoku.Import.OpenBd
                     Tsundoku.Import.Pdf
                     Tsundoku.Import.Sample
                     Tsundoku.Import.Types
-                    Tsundoku.Isbn
-                    Tsundoku.Outline
                     Tsundoku.Progress
-                    Tsundoku.Query
-                    Tsundoku.Ranking
+                    Tsundoku.Progress.Bar
                     Tsundoku.Rating
+                    Tsundoku.Rating.Chart
+                    Tsundoku.Rating.Ranking
                     Tsundoku.Reading
                     Tsundoku.Search
                     Tsundoku.Shelf
@@ -69,8 +69,8 @@ library
                     Tsundoku.Shelf.Postgres
                     Tsundoku.Shelf.Rows
                     Tsundoku.Shelf.Sqlite
+                    Tsundoku.Toc.Outline
                     Tsundoku.Types
-                    Tsundoku.Validation
   hs-source-dirs:   src answers
   -- ANCHOR: deps
   -- unicode-show: to show Japanese as it is in GHCi (uprint)

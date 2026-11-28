@@ -33,11 +33,11 @@ import Servant
 
 import Tsundoku.Api.Json (CardDetail (..), TocItem (..), WorkSummary (..),
                           detailOf)
-import Tsundoku.Form (explain)
+import Tsundoku.Custom.Form (explain)
 import Tsundoku.Html.Parts (hxPut, hxSwap, hxTarget, problemBox)
 import Tsundoku.Html.Routes (Fields, HTML, field)
-import Tsundoku.Outline (fromOutline)
 import Tsundoku.Shelf
+import Tsundoku.Toc.Outline (fromOutline)
 import Tsundoku.Types
 
 -- ANCHOR: text

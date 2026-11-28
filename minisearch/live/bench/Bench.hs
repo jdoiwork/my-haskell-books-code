@@ -6,10 +6,10 @@ module Main (main) where
 
 import Test.Tasty.Bench
 
-import MiniSearch.Corpus (corpus, queries)
-import MiniSearch.Index (addDocument, buildIndex, emptyIndex)
-import MiniSearch.Naive (buildIndexNaive, searchNaive)
-import MiniSearch.Search (search)
+import MiniSearch.Engine.Index (addDocument, buildIndex, emptyIndex)
+import MiniSearch.Engine.Search (search)
+import MiniSearch.Measure.Corpus (corpus, queries)
+import MiniSearch.Measure.Naive (buildIndexNaive, searchNaive)
 
 main :: IO ()
 main = do

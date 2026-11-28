@@ -7,7 +7,7 @@ import Data.List.NonEmpty (NonEmpty (..))
 import Test.Hspec
 import Test.QuickCheck
 
-import MiniMq.Broker
+import MiniMq.Core.Broker
 import MiniMq.Examples
 import MiniMq.Types
 import MqAnswers

@@ -9,9 +9,9 @@ import Network.Wai.Handler.Warp
    setPort)
 import System.Environment (lookupEnv)
 
-import MiniSearch.Api (app)
-import MiniSearch.Live (newLive)
-import MiniSearch.Load (readDocuments)
+import MiniSearch.Files.Load (readDocuments)
+import MiniSearch.Server.Api (app)
+import MiniSearch.Server.Live (newLive)
 
 main :: IO ()
 main = do

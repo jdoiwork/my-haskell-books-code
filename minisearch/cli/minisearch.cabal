@@ -17,15 +17,15 @@ common shared
 library
   import:           shared
   exposed-modules:  MiniSearch.Types
-                    MiniSearch.Tokenize
-                    MiniSearch.Index
-                    MiniSearch.Search
+                    MiniSearch.Text.Tokenize
+                    MiniSearch.Engine.Index
+                    MiniSearch.Engine.Search
                     MiniSearch.Samples
-                    MiniSearch.Load
-                    MiniSearch.Store
-                    MiniSearch.Snippet
-                    MiniSearch.Report
-                    MiniSearch.Cli
+                    MiniSearch.Files.Load
+                    MiniSearch.Files.Store
+                    MiniSearch.Text.Snippet
+                    MiniSearch.Command.Report
+                    MiniSearch.Command.Cli
                     MiniSearch.Answers
   hs-source-dirs:   src answers
   build-depends:

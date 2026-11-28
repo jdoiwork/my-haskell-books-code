@@ -15,7 +15,7 @@ import qualified Data.Text.IO.Utf8 as Utf8
 import System.Directory (listDirectory)
 import System.FilePath (takeExtension, (</>))
 
-import MiniSearch.Load (toDocument)
+import MiniSearch.Files.Load (toDocument)
 import MiniSearch.Types
 -- ANCHOR_END: head
 

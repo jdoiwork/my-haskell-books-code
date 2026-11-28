@@ -12,7 +12,7 @@ module MiniMq.Examples
 import Control.Monad.Trans.State.Strict (StateT (..))
 import Data.Function ((&))
 
-import MiniMq.Broker
+import MiniMq.Core.Broker
 import MiniMq.Types
 
 -- ANCHOR: post

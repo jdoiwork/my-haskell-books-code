@@ -12,12 +12,12 @@ import System.Timeout (timeout)
 import Test.Hspec
 import Test.QuickCheck
 
-import MiniMq.Client
-import MiniMq.Protocol
-import MiniMq.Server
-import MiniMq.Supervisor
+import MiniMq.Net.Client
+import MiniMq.Net.Protocol
+import MiniMq.Net.Server
+import MiniMq.Team.Supervisor
+import MiniMq.Team.Worker
 import MiniMq.Types
-import MiniMq.Worker
 import MqAnswers
 import GHC.Clock (getMonotonicTime)
 

@@ -13,8 +13,8 @@ import qualified Data.Map as Map
 import Data.Ord (Down (..))
 import Data.Text (Text)
 
-import MiniSearch.Index (postingsOf)
-import MiniSearch.Tokenize (tokenize)
+import MiniSearch.Engine.Index (postingsOf)
+import MiniSearch.Text.Tokenize (tokenize)
 import MiniSearch.Types
 -- ANCHOR_END: head
 

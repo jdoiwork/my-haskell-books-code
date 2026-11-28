@@ -20,8 +20,8 @@ common shared
 library
   import:           shared
   exposed-modules:  MiniMq.Types
-                    MiniMq.Routing
-                    MiniMq.Broker
+                    MiniMq.Core.Routing
+                    MiniMq.Core.Broker
                     MiniMq.Examples
                     MqAnswers
   hs-source-dirs:   src answers

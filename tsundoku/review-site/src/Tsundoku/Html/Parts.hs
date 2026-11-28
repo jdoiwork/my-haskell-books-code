@@ -59,12 +59,12 @@ import Lucid
 import Lucid.Base (makeAttribute)
 
 import Tsundoku.Api.Json
-import Tsundoku.Form (FormRow (..), Widget (..))
 import Tsundoku.Card (Card (rating, work))
-import Tsundoku.Labels (eventLabel, stateLabel)
-import Tsundoku.Review (Month (..), MonthStat (..), Pace (..), Seen (..))
+import Tsundoku.Custom.Form (FormRow (..), Widget (..))
 import Tsundoku.Rating (RatingStyle, Score, marks, render, score, scoreValue,
                         snap, step)
+import Tsundoku.Reading.Labels (eventLabel, stateLabel)
+import Tsundoku.Review (Month (..), MonthStat (..), Pace (..), Seen (..))
 import Tsundoku.Types (Pages (..), Work (title), WorkId (..))
 -- ANCHOR_END: header
 
@@ -422,9 +422,9 @@ flatItems = concatMap (\item -> item : flatItems item.children)
 -- ANCHOR: attrs
 -- 🎛️ The form of my own attributes and states, row by row, as the
 --    definitions say. Only the drawing is here: the rows come from
---    Tsundoku.Form, which knows nothing of HTML.
+--    Tsundoku.Custom.Form, which knows nothing of HTML.
 -- 自分で決めた属性と状態のフォーム。定義のとおり、1行ずつ。ここにあるのは
--- 描き方だけ：行は Tsundoku.Form から来る（そちらは HTML を知らない）
+-- 描き方だけ：行は Tsundoku.Custom.Form から来る（そちらは HTML を知らない）
 attrsPart :: Int -> [FormRow] -> Html ()
 attrsPart wid rows =
   div_ [id_ "attrs"] $ do

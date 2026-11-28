@@ -30,20 +30,20 @@ import Hasql.Session qualified as Session
 import Hasql.Statement (preparable)
 import Pqi.Ffi qualified as Pqi
 
-import ShelfAnswers.Store.Move
 import ShelfAnswers.Search.NotesOnly
-import ShelfAnswers.Store.Orphans
 import ShelfAnswers.Search.Spoilers
+import ShelfAnswers.Store.Move
+import ShelfAnswers.Store.Orphans
 import ShelfAnswers.Store.Tags
 import ShelfContract
 import Tsundoku.Card (Card (..), ratingsOf)
 import Tsundoku.Examples
-import Tsundoku.Outline
 import Tsundoku.Search (Hit (..), Place (..))
 import Tsundoku.Shelf
 import Tsundoku.Shelf.Memory
 import Tsundoku.Shelf.Postgres
 import Tsundoku.Shelf.Sqlite
+import Tsundoku.Toc.Outline
 import Tsundoku.Types
 -- ANCHOR_END: imports
 

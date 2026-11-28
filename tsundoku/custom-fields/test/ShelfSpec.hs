@@ -36,11 +36,11 @@ import ShelfAnswers.Store.Tags
 import ShelfContract
 import Tsundoku.Card (Card (..), ratingsOf)
 import Tsundoku.Examples
-import Tsundoku.Outline
 import Tsundoku.Shelf
 import Tsundoku.Shelf.Memory
 import Tsundoku.Shelf.Postgres
 import Tsundoku.Shelf.Sqlite
+import Tsundoku.Toc.Outline
 import Tsundoku.Types
 -- ANCHOR_END: imports
 

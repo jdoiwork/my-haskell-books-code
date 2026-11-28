@@ -20,9 +20,9 @@ import Text.Megaparsec
 import Text.Megaparsec.Char (space, space1, string)
 
 import Tsundoku.Card (Card)
-import Tsundoku.Query
+import Tsundoku.Custom.Query
+import Tsundoku.Custom.Validation
 import Tsundoku.Types
-import Tsundoku.Validation
 -- ANCHOR_END: head
 
 -- ANCHOR: search

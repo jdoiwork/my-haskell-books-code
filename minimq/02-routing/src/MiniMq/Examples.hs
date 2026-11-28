@@ -11,7 +11,7 @@ module MiniMq.Examples
 
 import Data.Function ((&))
 
-import MiniMq.Broker
+import MiniMq.Core.Broker
 import MiniMq.Types
 
 -- ANCHOR: post

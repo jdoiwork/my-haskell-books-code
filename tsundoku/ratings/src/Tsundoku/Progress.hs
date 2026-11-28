@@ -1,8 +1,8 @@
 -- ANCHOR: all
 -- | How far I have read: fold the table of contents with a monoid.
---   Pure functions only; how to show it is the job of Tsundoku.Bar.
+--   Pure functions only; how to show it is the job of Tsundoku.Progress.Bar.
 -- どこまで読んだか：目次の木を、モノイドで畳む。
--- 純粋な関数だけ。どう見せるかは Tsundoku.Bar の仕事
+-- 純粋な関数だけ。どう見せるかは Tsundoku.Progress.Bar の仕事
 -- ANCHOR: header
 module Tsundoku.Progress
   ( -- * Progress / 進み具合

@@ -60,7 +60,7 @@ import Data.Tree (Forest, Tree (..), drawForest, flatten)
 
 import Tsundoku.Card
 import Tsundoku.Custom
-import Tsundoku.Field
+import Tsundoku.Custom.Field
 import Tsundoku.Rating
 import Tsundoku.Types
 -- ANCHOR_END: imports

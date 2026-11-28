@@ -12,10 +12,10 @@ import Test.Hspec
 import Test.Hspec.QuickCheck (prop)
 import Test.QuickCheck hiding (total)
 
-import Tsundoku.Bar
 import Tsundoku.Card
 import Tsundoku.Examples
 import Tsundoku.Progress
+import Tsundoku.Progress.Bar
 import Tsundoku.Rating
 import Tsundoku.Reading
 import Tsundoku.Types

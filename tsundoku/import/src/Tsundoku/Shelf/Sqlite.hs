@@ -32,7 +32,7 @@ import Database.SQLite.Simple qualified as SQLite
 import Tsundoku.Card qualified as Card
 import Tsundoku.Card (Card (..), newCard)
 import Tsundoku.Custom qualified as Custom
-import Tsundoku.Query (search)
+import Tsundoku.Custom.Query (search)
 import Tsundoku.Rating (Score, scoreValue)
 import Tsundoku.Shelf
 import Tsundoku.Shelf.Rows

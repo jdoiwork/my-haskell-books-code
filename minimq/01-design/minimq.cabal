@@ -19,7 +19,7 @@ common shared
 library
   import:           shared
   exposed-modules:  MiniMq.Types
-                    MiniMq.Broker
+                    MiniMq.Core.Broker
                     MiniMq.Examples
                     MqAnswers
   hs-source-dirs:   src answers

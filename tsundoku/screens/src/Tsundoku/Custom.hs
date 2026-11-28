@@ -34,8 +34,8 @@ import Data.Text qualified as T
 import Data.Text.Read qualified as T
 import Data.Time.Format.ISO8601 (iso8601ParseM, iso8601Show)
 
+import Tsundoku.Custom.Validation
 import Tsundoku.Types
-import Tsundoku.Validation
 -- ANCHOR_END: header
 
 -- ANCHOR: readValue

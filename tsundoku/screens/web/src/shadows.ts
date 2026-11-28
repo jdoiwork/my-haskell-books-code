@@ -1,9 +1,10 @@
 // ANCHOR: all
 // What only this screen does with the model's numbers: its shadows.
-// The words and the rounding follow the Haskell side (Tsundoku.Labels,
-// Tsundoku.Rating's render), so every screen says the same thing.
+// The words and the rounding follow the Haskell side
+// (Tsundoku.Reading.Labels, Tsundoku.Rating's render), so every screen says
+// the same thing.
 // この画面だけが、モデルの数にすること：その影。言葉と丸め方は、Haskell の
-// 側（Tsundoku.Labels、Tsundoku.Rating の render）に合わせてある。
+// 側（Tsundoku.Reading.Labels、Tsundoku.Rating の render）に合わせてある。
 // どの画面も、同じことを言うように
 import type { TocItem } from "./tsundoku-api";
 

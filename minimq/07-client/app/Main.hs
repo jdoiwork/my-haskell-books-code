@@ -2,8 +2,8 @@
 -- minimq のサーバー。ジャーナルつきで、受付係は監督役の下で動く
 module Main (main) where
 
-import MiniMq.Server
-import MiniMq.Supervisor
+import MiniMq.Net.Server
+import MiniMq.Team.Supervisor
 
 -- ANCHOR: main
 main :: IO ()

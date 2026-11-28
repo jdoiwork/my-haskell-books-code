@@ -24,7 +24,7 @@ import Data.Text qualified as T
 import Data.Traversable (mapAccumL)
 import Data.Tree (Forest, flatten)
 
-import Tsundoku.Isbn (Isbn, IsbnProblem (..), isbnText)
+import Tsundoku.Import.Isbn (Isbn, IsbnProblem (..), isbnText)
 import Tsundoku.Types
 -- ANCHOR_END: header
 

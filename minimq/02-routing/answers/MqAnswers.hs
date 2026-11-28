@@ -8,7 +8,7 @@ module MqAnswers
 
 import Control.Monad (filterM)
 
-import MiniMq.Broker
+import MiniMq.Core.Broker
 import MiniMq.Types
 
 -- ANCHOR: dryRun

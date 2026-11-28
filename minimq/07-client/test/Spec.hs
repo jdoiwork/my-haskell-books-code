@@ -9,14 +9,14 @@ import qualified Data.Text as T
 import System.Timeout (timeout)
 import Test.Hspec
 
-import MiniMq.Client
-import MiniMq.Crew
 import MiniMq.Guild
-import MiniMq.Protocol
-import MiniMq.Server
-import MiniMq.Typed
+import MiniMq.Net.Client
+import MiniMq.Net.Protocol
+import MiniMq.Net.Server
+import MiniMq.Net.Typed
+import MiniMq.Net.Wire (Conn)
+import MiniMq.Team.Crew
 import MiniMq.Types
-import MiniMq.Wire (Conn)
 import MqAnswers
 
 -- ANCHOR: setup

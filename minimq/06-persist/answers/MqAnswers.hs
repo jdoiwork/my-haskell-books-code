@@ -6,7 +6,7 @@ module MqAnswers
   , worthCompacting
   ) where
 
-import MiniMq.Broker
+import MiniMq.Core.Broker
 import MiniMq.Types
 
 -- ANCHOR: wasted

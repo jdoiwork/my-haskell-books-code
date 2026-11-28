@@ -31,7 +31,7 @@ import Servant.Server.Generic (AsServer)
 import Tsundoku.Api.Json
 import Tsundoku.Api.Routes
 import Tsundoku.Card (checkWork)
-import Tsundoku.Form (explain)
+import Tsundoku.Custom.Form (explain)
 import Tsundoku.Rating (score)
 import Tsundoku.Shelf
 import Tsundoku.Types

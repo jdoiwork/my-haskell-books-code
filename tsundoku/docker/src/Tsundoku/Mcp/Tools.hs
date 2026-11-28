@@ -27,14 +27,14 @@ import Data.Text qualified as T
 import Data.Time (UTCTime)
 
 import Tsundoku.Api.Json
-import Tsundoku.Form (explain)
+import Tsundoku.Card (Card (..))
+import Tsundoku.Custom (showValue)
+import Tsundoku.Custom.Form (explain)
 import Tsundoku.Import (publisherDef)
 import Tsundoku.Mcp.Toc
 import Tsundoku.Mcp.Wire
+import Tsundoku.Reading.Labels (eventLabel, stateLabel)
 import Tsundoku.Shelf
-import Tsundoku.Card (Card (..))
-import Tsundoku.Custom (showValue)
-import Tsundoku.Labels (eventLabel, stateLabel)
 import Tsundoku.Tui.View (workLine)
 import Tsundoku.Types
 -- ANCHOR_END: header

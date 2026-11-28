@@ -4,8 +4,8 @@
 module WrongMailbox where
 
 import MiniMq.Guild
-import MiniMq.Typed
-import MiniMq.Wire
+import MiniMq.Net.Typed
+import MiniMq.Net.Wire
 
 -- ANCHOR: wrong
 openShop :: Conn -> IO ()

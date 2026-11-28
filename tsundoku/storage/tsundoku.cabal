@@ -31,14 +31,13 @@ library
                     ShelfAnswers.Store.Move
                     ShelfAnswers.Store.Orphans
                     ShelfAnswers.Store.Tags
-                    Tsundoku.Bar
                     Tsundoku.Card
-                    Tsundoku.Chart
                     Tsundoku.Examples
-                    Tsundoku.Outline
                     Tsundoku.Progress
-                    Tsundoku.Ranking
+                    Tsundoku.Progress.Bar
                     Tsundoku.Rating
+                    Tsundoku.Rating.Chart
+                    Tsundoku.Rating.Ranking
                     Tsundoku.Reading
                     Tsundoku.Shelf
                     Tsundoku.Shelf.Config
@@ -46,6 +45,7 @@ library
                     Tsundoku.Shelf.Postgres
                     Tsundoku.Shelf.Rows
                     Tsundoku.Shelf.Sqlite
+                    Tsundoku.Toc.Outline
                     Tsundoku.Types
   hs-source-dirs:   src answers
   -- ANCHOR: deps

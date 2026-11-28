@@ -7,7 +7,7 @@ module MiniSearch.Samples
   , sampleIndex
   ) where
 
-import MiniSearch.Index (buildIndex)
+import MiniSearch.Engine.Index (buildIndex)
 import MiniSearch.Types
 
 -- 📜 The guild library: six short notes about monsters and places.

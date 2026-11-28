@@ -8,7 +8,7 @@ import qualified Data.Text as T
 import Test.Hspec
 import Test.QuickCheck
 
-import MiniSearch.Index (buildIndex)
+import MiniSearch.Engine.Index (buildIndex)
 import MiniSearch.Samples (sampleDocs)
 import MiniSearch.Types
 import Review.Suggest
@@ -21,8 +21,8 @@ import Data.Aeson (encode)
 import Test.Hspec.Wai
 import Test.Hspec.Wai.Matcher (bodyEquals)
 
-import MiniSearch.Live (newLive)
-import MiniSearch.Tokenizer (english, japanese)
+import MiniSearch.Server.Live (newLive)
+import MiniSearch.Text.Tokenizer (english, japanese)
 import Review.SuggestApi
 -- ANCHOR_END: apiImports
 

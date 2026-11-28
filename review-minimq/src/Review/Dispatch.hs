@@ -24,10 +24,10 @@ import qualified Data.Set as Set
 import qualified Data.Text as T
 import GHC.Generics (Generic)
 
-import MiniMq.Client (withClient)
-import MiniMq.Server (withServer)
-import MiniMq.Supervisor
-import MiniMq.Typed
+import MiniMq.Net.Client (withClient)
+import MiniMq.Net.Server (withServer)
+import MiniMq.Net.Typed
+import MiniMq.Team.Supervisor
 import MiniMq.Types
 -- ANCHOR_END: head
 

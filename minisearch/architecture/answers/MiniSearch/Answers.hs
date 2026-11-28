@@ -12,10 +12,10 @@ module MiniSearch.Answers
 
 import qualified Data.Text as T
 
-import MiniSearch.Bigram (bigramTokenize, charSnippet, isJapanese)
-import MiniSearch.Snippet (snippet)
-import MiniSearch.Tokenize (tokenize)
-import MiniSearch.Tokenizer (Tokenizer (..))
+import MiniSearch.Text.Bigram (bigramTokenize, charSnippet, isJapanese)
+import MiniSearch.Text.Snippet (snippet)
+import MiniSearch.Text.Tokenize (tokenize)
+import MiniSearch.Text.Tokenizer (Tokenizer (..))
 import MiniSearch.Types (Token (..))
 -- ANCHOR_END: head
 
