@@ -19,8 +19,8 @@ import Control.Exception (Exception)
 import Data.Map.Strict (Map)
 import Data.Text (Text)
 
-import MiniRegex.Program (Program)
-import MiniRegex.Syntax (Pattern)
+import MiniRegex.Machine.Program (Program)
+import MiniRegex.Pattern.Syntax (Pattern)
 -- ANCHOR_END: imports
 
 -- ANCHOR: regex

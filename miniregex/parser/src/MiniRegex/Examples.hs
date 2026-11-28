@@ -23,8 +23,8 @@ import Data.Text qualified as T
 import Data.Text.IO qualified as TIO
 
 import MiniRegex
-import MiniRegex.Parser (parsePattern)
-import MiniRegex.Pretty (drawPattern)
+import MiniRegex.Pattern.Parser (parsePattern)
+import MiniRegex.Pattern.Pretty (drawPattern)
 -- ANCHOR_END: imports
 
 -- ANCHOR: records

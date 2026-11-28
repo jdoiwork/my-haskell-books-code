@@ -75,19 +75,19 @@ import Data.Text qualified as T
 import Data.Text.IO qualified as TIO
 
 import MiniRegex hiding (engine)
-import MiniRegex.Candidates (ends)
-import MiniRegex.Compile (listing, showInst)
-import MiniRegex.Cursor (Cursor (..), cursorAt)
+import MiniRegex.Match.Candidates (ends)
+import MiniRegex.Machine.Compile (listing, showInst)
+import MiniRegex.Match.Cursor (Cursor (..), cursorAt)
 import MiniRegex.Engine (runnerFor, searchCounting, searchCountingBy)
-import MiniRegex.Parser (parsePattern)
-import MiniRegex.Pretty (drawPattern)
-import MiniRegex.STVM (scanVMST, slotsOf)
-import MiniRegex.Pike (blocker)
-import MiniRegex.Prefilter
+import MiniRegex.Pattern.Parser (parsePattern)
+import MiniRegex.Pattern.Pretty (drawPattern)
+import MiniRegex.Backtrack.STVM (scanVMST, slotsOf)
+import MiniRegex.Linear.Pike (blocker)
+import MiniRegex.Machine.Prefilter
   ( Finder (..), Prefilter (..), Start (..), noPrefilter, places )
-import MiniRegex.Program (Inst (Take))
+import MiniRegex.Machine.Program (Inst (Take))
 import MiniRegex.Types (Regex (..), program, tree)
-import MiniRegex.VM (scanVM)
+import MiniRegex.Backtrack.VM (scanVM)
 -- ANCHOR_END: imports
 
 -- ANCHOR: records

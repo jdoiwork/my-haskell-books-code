@@ -22,40 +22,40 @@ library
   import:           shared
   exposed-modules:  MiniRegex
                     MiniRegex.Types
-                    MiniRegex.Syntax
-                    MiniRegex.Parser
-                    MiniRegex.Pretty
-                    MiniRegex.Groups
-                    MiniRegex.Width
-                    MiniRegex.Cursor
-                    MiniRegex.Caps
-                    MiniRegex.UcdFile
-                    MiniRegex.Ucd
+                    MiniRegex.Pattern.Syntax
+                    MiniRegex.Pattern.Parser
+                    MiniRegex.Pattern.Pretty
+                    MiniRegex.Pattern.Groups
+                    MiniRegex.Pattern.Width
+                    MiniRegex.Match.Cursor
+                    MiniRegex.Match.Caps
+                    MiniRegex.Unicode.UcdFile
+                    MiniRegex.Unicode.Ucd
                     MiniRegex.Unicode
-                    MiniRegex.Grapheme
-                    MiniRegex.Rules
-                    MiniRegex.Candidates
-                    MiniRegex.Continuation
-                    MiniRegex.Program
-                    MiniRegex.Compile
-                    MiniRegex.VM
-                    MiniRegex.Stack
-                    MiniRegex.STVM
-                    MiniRegex.Pike
-                    MiniRegex.PikeST
-                    MiniRegex.Bounded
-                    MiniRegex.Race
-                    MiniRegex.Prefilter
-                    MiniRegex.LazyDFA
+                    MiniRegex.Unicode.Grapheme
+                    MiniRegex.Match.Rules
+                    MiniRegex.Match.Candidates
+                    MiniRegex.Match.Continuation
+                    MiniRegex.Machine.Program
+                    MiniRegex.Machine.Compile
+                    MiniRegex.Backtrack.VM
+                    MiniRegex.Backtrack.Stack
+                    MiniRegex.Backtrack.STVM
+                    MiniRegex.Linear.Pike
+                    MiniRegex.Linear.PikeST
+                    MiniRegex.Backtrack.Bounded
+                    MiniRegex.Machine.Race
+                    MiniRegex.Machine.Prefilter
+                    MiniRegex.Linear.LazyDFA
                     MiniRegex.Engine
-                    MiniRegex.Template
+                    MiniRegex.Pattern.Template
                     MiniRegex.Examples
-                    MiniRegex.Compat
-                    MiniRegex.Portable
-                    MiniRegex.Grep
-                    MiniRegex.Typed
-                    MiniRegex.Quote
-                    MiniRegex.Quoted
+                    MiniRegex.Tools.Compat
+                    MiniRegex.Tools.Portable
+                    MiniRegex.Tools.Grep
+                    MiniRegex.Tools.Typed
+                    MiniRegex.Tools.Quote
+                    MiniRegex.Tools.Quoted
                     Text.Regex.MiniRegex
                     RegexAnswers
                     PolishAnswers

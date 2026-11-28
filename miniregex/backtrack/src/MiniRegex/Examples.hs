@@ -27,10 +27,10 @@ import Data.Text qualified as T
 import Data.Text.IO qualified as TIO
 
 import MiniRegex
-import MiniRegex.Candidates (ends)
-import MiniRegex.Cursor (Cursor (..))
-import MiniRegex.Parser (parsePattern)
-import MiniRegex.Pretty (drawPattern)
+import MiniRegex.Match.Candidates (ends)
+import MiniRegex.Match.Cursor (Cursor (..))
+import MiniRegex.Pattern.Parser (parsePattern)
+import MiniRegex.Pattern.Pretty (drawPattern)
 import MiniRegex.Types (tree)
 -- ANCHOR_END: imports
 

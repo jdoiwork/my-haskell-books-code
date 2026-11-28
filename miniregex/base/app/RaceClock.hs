@@ -19,11 +19,11 @@ import GHC.Clock (getMonotonicTimeNSec)
 import Text.Printf (printf)
 
 import MiniRegex
+import MiniRegex.Backtrack.STVM (scanVMST)
 import MiniRegex.Engine (Runner, scanSwitching, searchCountingBy)
 import MiniRegex.Examples (surely)
-import MiniRegex.PikeST (scanPikeST)
-import MiniRegex.Race (findRacing)
-import MiniRegex.STVM (scanVMST)
+import MiniRegex.Linear.PikeST (scanPikeST)
+import MiniRegex.Machine.Race (findRacing)
 -- ANCHOR_END: imports
 
 -- ANCHOR: main

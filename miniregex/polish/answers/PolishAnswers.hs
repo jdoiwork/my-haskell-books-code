@@ -19,11 +19,11 @@ import Language.Haskell.TH.Quote (QuasiQuoter (..))
 import Language.Haskell.TH.Syntax (lift)
 
 import MiniRegex
-import MiniRegex.Parser (parsePattern)
-import MiniRegex.Pretty (render)
-import MiniRegex.Quote (re)
-import MiniRegex.Quoted (readInt)
-import MiniRegex.Typed (TypedMatch)
+import MiniRegex.Pattern.Parser (parsePattern)
+import MiniRegex.Pattern.Pretty (render)
+import MiniRegex.Tools.Quote (re)
+import MiniRegex.Tools.Quoted (readInt)
+import MiniRegex.Tools.Typed (TypedMatch)
 -- ANCHOR_END: head
 
 -- ANCHOR: whole

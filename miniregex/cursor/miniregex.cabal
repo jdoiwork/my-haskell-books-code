@@ -18,28 +18,28 @@ library
   import:           shared
   exposed-modules:  MiniRegex
                     MiniRegex.Types
-                    MiniRegex.Syntax
-                    MiniRegex.Parser
-                    MiniRegex.Pretty
-                    MiniRegex.Groups
-                    MiniRegex.Width
-                    MiniRegex.Cursor
-                    MiniRegex.Caps
+                    MiniRegex.Pattern.Syntax
+                    MiniRegex.Pattern.Parser
+                    MiniRegex.Pattern.Pretty
+                    MiniRegex.Pattern.Groups
+                    MiniRegex.Pattern.Width
+                    MiniRegex.Match.Cursor
+                    MiniRegex.Match.Caps
                     MiniRegex.Unicode
-                    MiniRegex.Rules
-                    MiniRegex.Candidates
-                    MiniRegex.Continuation
-                    MiniRegex.Program
-                    MiniRegex.Compile
-                    MiniRegex.VM
-                    MiniRegex.Stack
-                    MiniRegex.STVM
-                    MiniRegex.Pike
-                    MiniRegex.Prefilter
+                    MiniRegex.Match.Rules
+                    MiniRegex.Match.Candidates
+                    MiniRegex.Match.Continuation
+                    MiniRegex.Machine.Program
+                    MiniRegex.Machine.Compile
+                    MiniRegex.Backtrack.VM
+                    MiniRegex.Backtrack.Stack
+                    MiniRegex.Backtrack.STVM
+                    MiniRegex.Linear.Pike
+                    MiniRegex.Machine.Prefilter
                     MiniRegex.Engine
-                    MiniRegex.Template
+                    MiniRegex.Pattern.Template
                     MiniRegex.Examples
-                    MiniRegex.Compat
+                    MiniRegex.Tools.Compat
                     RegexAnswers
   hs-source-dirs:   src answers
   -- The parser, and the names of the groups it has read

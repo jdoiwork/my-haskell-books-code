@@ -20,9 +20,9 @@ import Control.Exception (Exception)
 import Data.Map.Strict (Map)
 import Data.Text (Text)
 
-import MiniRegex.Prefilter (Prefilter)
-import MiniRegex.Program (Program)
-import MiniRegex.Syntax (Pattern)
+import MiniRegex.Machine.Prefilter (Prefilter)
+import MiniRegex.Machine.Program (Program)
+import MiniRegex.Pattern.Syntax (Pattern)
 -- ANCHOR_END: imports
 
 -- ANCHOR: regex

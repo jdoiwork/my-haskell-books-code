@@ -62,7 +62,7 @@ import Data.Text.Foreign (lengthWord8)
 import MiniRegex.Engine
   ( compilePattern, compileTree, nonEmptyAt, nonEmptyWithin
   , searchFrom, searchWithin )
-import MiniRegex.Template (Template, expand, template)
+import MiniRegex.Pattern.Template (Template, expand, template)
 import MiniRegex.Types hiding (source)
 import MiniRegex.Types qualified as Types
 -- ANCHOR_END: imports

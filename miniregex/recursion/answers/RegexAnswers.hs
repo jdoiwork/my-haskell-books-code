@@ -20,7 +20,7 @@ import Data.Text (Text)
 import Data.Text qualified as T
 
 import MiniRegex
-import MiniRegex.Syntax
+import MiniRegex.Pattern.Syntax
 -- ANCHOR_END: head
 
 -- The design chapter's training

@@ -24,7 +24,7 @@ import GHC.IO.Exception (IOErrorType (ResourceVanished), ioe_type)
 import System.IO.Error (ioeGetErrorString)
 
 import MiniRegex
-import MiniRegex.Grep
+import MiniRegex.Tools.Grep
 -- ANCHOR_END: imports
 
 -- ANCHOR: main

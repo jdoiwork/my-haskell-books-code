@@ -3,7 +3,7 @@
 -- ^ をくり返そうとする（PCRE2 のエラー 109）。木には、それを入れる場所がない
 module RepeatAnchor where
 
-import MiniRegex.Syntax
+import MiniRegex.Pattern.Syntax
 
 -- ^*
 startStar :: Piece

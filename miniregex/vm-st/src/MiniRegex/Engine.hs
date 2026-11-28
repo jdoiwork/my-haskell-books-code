@@ -33,18 +33,18 @@ import Data.Map.Strict qualified as Map
 import Data.Text (Text)
 import Data.Text qualified as T
 
-import MiniRegex.Candidates (ends)
-import MiniRegex.Caps
-import MiniRegex.Compile (compileTree, programLimit, programSize)
-import MiniRegex.Continuation (matchAt)
-import MiniRegex.Cursor
-import MiniRegex.Groups (groupCount, groupNames)
-import MiniRegex.Parser (parsePattern)
-import MiniRegex.Program (Program)
-import MiniRegex.STVM (scanVMST)
-import MiniRegex.Syntax (Pattern)
+import MiniRegex.Backtrack.STVM (scanVMST)
+import MiniRegex.Backtrack.VM
+import MiniRegex.Machine.Compile (compileTree, programLimit, programSize)
+import MiniRegex.Machine.Program (Program)
+import MiniRegex.Match.Candidates (ends)
+import MiniRegex.Match.Caps
+import MiniRegex.Match.Continuation (matchAt)
+import MiniRegex.Match.Cursor
+import MiniRegex.Pattern.Groups (groupCount, groupNames)
+import MiniRegex.Pattern.Parser (parsePattern)
+import MiniRegex.Pattern.Syntax (Pattern)
 import MiniRegex.Types
-import MiniRegex.VM
 -- ANCHOR_END: imports
 
 -- ANCHOR: compile

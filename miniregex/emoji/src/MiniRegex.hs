@@ -66,14 +66,14 @@ import Data.Text (Text)
 import Data.Text qualified as T
 import Data.Text.Foreign (lengthWord8)
 
-import MiniRegex.Cursor (Cursor, headOf, step)
 import MiniRegex.Engine
   ( budgetFor, chooseEngine, compilePattern, compileTree, nonEmptyAtCursor
   , nonEmptySharing, nonEmptyWithinAt, searchAt, searchFrom, searchSharing
   , searchWithin, searchWithinAt )
-import MiniRegex.LazyDFA (dfaFind, dfaFindAll)
-import MiniRegex.Prefilter (Prefilter (..), Start (..), prefilterOf)
-import MiniRegex.Template (Template, expand, template)
+import MiniRegex.Linear.LazyDFA (dfaFind, dfaFindAll)
+import MiniRegex.Machine.Prefilter (Prefilter (..), Start (..), prefilterOf)
+import MiniRegex.Match.Cursor (Cursor, headOf, step)
+import MiniRegex.Pattern.Template (Template, expand, template)
 import MiniRegex.Types hiding (engine, source)
 import MiniRegex.Types qualified as Types
 -- ANCHOR_END: imports

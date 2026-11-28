@@ -24,7 +24,7 @@ import Data.Text.Encoding (decodeUtf8')
 import Data.Text.Foreign (lengthWord8)
 
 import MiniRegex (Match (..), Span (..), find, findAll)
-import MiniRegex.Portable (Backend)
+import MiniRegex.Tools.Portable (Backend)
 import Text.Regex.Base.Impl (polymatch, polymatchM)
 import Text.Regex.MiniRegex
 -- ANCHOR_END: head

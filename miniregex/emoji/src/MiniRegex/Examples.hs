@@ -90,26 +90,26 @@ import Data.Text qualified as T
 import Data.Text.IO qualified as TIO
 
 import MiniRegex hiding (engine)
-import MiniRegex.Candidates (ends)
-import MiniRegex.Compile (compilePlain, listing, showInst)
-import MiniRegex.Cursor (at, cursorAt, headOf)
 import MiniRegex.Engine
   ( Runner, budgetFor, nonEmptyAt, runnerFor, searchCounting
   , searchCountingBy, searchFrom )
+import MiniRegex.Machine.Compile (compilePlain, listing, showInst)
+import MiniRegex.Match.Candidates (ends)
+import MiniRegex.Match.Cursor (at, cursorAt, headOf)
 -- ANCHOR: emojiimport
-import MiniRegex.Grapheme (clusterCount, clusters, takeClusters)
+import MiniRegex.Unicode.Grapheme (clusterCount, clusters, takeClusters)
 -- ANCHOR_END: emojiimport
-import MiniRegex.Parser (parsePattern)
-import MiniRegex.Pretty (drawPattern)
-import MiniRegex.PikeST (scanPikeST)
-import MiniRegex.STVM (scanVMST, scanVMSTEach, slotsOf)
-import MiniRegex.Pike (blocker)
-import MiniRegex.Prefilter
+import MiniRegex.Pattern.Parser (parsePattern)
+import MiniRegex.Pattern.Pretty (drawPattern)
+import MiniRegex.Linear.PikeST (scanPikeST)
+import MiniRegex.Backtrack.STVM (scanVMST, scanVMSTEach, slotsOf)
+import MiniRegex.Linear.Pike (blocker)
+import MiniRegex.Machine.Prefilter
   ( Finder (..), Lead (..), Prefilter (..), Start (..), noPrefilter, places
   , prefilterOf )
-import MiniRegex.Program (Inst (Take), instructions)
+import MiniRegex.Machine.Program (Inst (Take), instructions)
 import MiniRegex.Types (Regex (..), program, tree)
-import MiniRegex.VM (Answer (..), scanVM)
+import MiniRegex.Backtrack.VM (Answer (..), scanVM)
 -- ANCHOR_END: imports
 
 -- ANCHOR: records

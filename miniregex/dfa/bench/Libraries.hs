@@ -24,7 +24,7 @@ import Text.Regex.TDFA.Text ()
 -- ANCHOR: miniimports
 import MiniRegex
 import MiniRegex.Examples (fieldOf, guildBook, surely)
-import MiniRegex.LazyDFA (dfaCountEnds, dfaSpans)
+import MiniRegex.Linear.LazyDFA (dfaCountEnds, dfaSpans)
 -- ANCHOR_END: miniimports
 -- ANCHOR_END: imports
 

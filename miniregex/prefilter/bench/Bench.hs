@@ -13,9 +13,9 @@ import Data.Text (Text)
 import Test.Tasty.Bench
 
 import MiniRegex
-import MiniRegex.Cursor (cursorAt)
 import MiniRegex.Examples (archive, byKmp, everywhere, surely)
-import MiniRegex.Prefilter (kmpPlaces, textPlaces)
+import MiniRegex.Machine.Prefilter (kmpPlaces, textPlaces)
+import MiniRegex.Match.Cursor (cursorAt)
 -- ANCHOR_END: imports
 
 -- ANCHOR: main

@@ -13,14 +13,14 @@ import Test.QuickCheck hiding (once)
 import Text.Regex.Pcre2 qualified as Pcre2
 
 import MiniRegex
-import MiniRegex.Candidates (ends)
-import MiniRegex.Compat
-import MiniRegex.Cursor (Cursor (..))
 import MiniRegex.Engine (searchFromList)
 import MiniRegex.Examples
-import MiniRegex.Parser
-import MiniRegex.Pretty
-import MiniRegex.Syntax
+import MiniRegex.Match.Candidates (ends)
+import MiniRegex.Match.Cursor (Cursor (..))
+import MiniRegex.Pattern.Parser
+import MiniRegex.Pattern.Pretty
+import MiniRegex.Pattern.Syntax
+import MiniRegex.Tools.Compat
 import MiniRegex.Types (options, tree)
 import RegexAnswers
 -- ANCHOR_END: imports

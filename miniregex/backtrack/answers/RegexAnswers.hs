@@ -18,10 +18,10 @@ import Data.Ord (comparing)
 import Data.Text (Text)
 import Data.Text qualified as T
 
-import MiniRegex.Candidates (ends)
-import MiniRegex.Continuation (run)
-import MiniRegex.Cursor
-import MiniRegex.Syntax
+import MiniRegex.Match.Candidates (ends)
+import MiniRegex.Match.Continuation (run)
+import MiniRegex.Match.Cursor
+import MiniRegex.Pattern.Syntax
 import MiniRegex.Types
 -- ANCHOR_END: head
 

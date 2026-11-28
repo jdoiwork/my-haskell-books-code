@@ -12,8 +12,8 @@ import Test.Tasty.Bench
 
 import MiniRegex
 import MiniRegex.Engine (searchCountingBy, searchFromCont)
-import MiniRegex.STVM (scanVMSTFresh)
-import MiniRegex.VM (scanVM)
+import MiniRegex.Backtrack.STVM (scanVMSTFresh)
+import MiniRegex.Backtrack.VM (scanVM)
 import MiniRegex.Examples (records, surely)
 -- ANCHOR_END: imports
 

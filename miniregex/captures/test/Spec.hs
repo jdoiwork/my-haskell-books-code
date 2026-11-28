@@ -15,13 +15,13 @@ import Text.Regex.Pcre2 qualified as Pcre2
 import Data.Map.Strict qualified as Map
 
 import MiniRegex
-import MiniRegex.Compat
 import MiniRegex.Engine (nonEmptyAt, searchFromList)
 import MiniRegex.Examples
-import MiniRegex.Groups (groupCount)
-import MiniRegex.Parser
-import MiniRegex.Pretty
-import MiniRegex.Syntax
+import MiniRegex.Pattern.Groups (groupCount)
+import MiniRegex.Pattern.Parser
+import MiniRegex.Pattern.Pretty
+import MiniRegex.Pattern.Syntax
+import MiniRegex.Tools.Compat
 import RegexAnswers
 -- ANCHOR_END: imports
 

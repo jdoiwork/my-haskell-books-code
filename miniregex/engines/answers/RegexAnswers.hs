@@ -20,15 +20,15 @@ import Data.Text (Text)
 import Data.Text qualified as T
 import Data.Text.Unsafe (lengthWord8)
 
-import MiniRegex.Compile
-  (Line (..), apart, assemble, nextAtoms, possess, writeOut)
-import MiniRegex.Cursor (Cursor, byte, whole)
+import MiniRegex.Backtrack.STVM (scanVMST)
+import MiniRegex.Backtrack.VM (Answer (..))
 import MiniRegex.Engine (Runner)
-import MiniRegex.PikeST (scanPikeST)
-import MiniRegex.Program
-import MiniRegex.STVM (scanVMST)
-import MiniRegex.Syntax
-import MiniRegex.VM (Answer (..))
+import MiniRegex.Linear.PikeST (scanPikeST)
+import MiniRegex.Machine.Compile
+  (Line (..), apart, assemble, nextAtoms, possess, writeOut)
+import MiniRegex.Machine.Program
+import MiniRegex.Match.Cursor (Cursor, byte, whole)
+import MiniRegex.Pattern.Syntax
 -- ANCHOR_END: head
 
 -- The design chapter's training

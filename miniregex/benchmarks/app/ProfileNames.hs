@@ -12,9 +12,9 @@ import Data.Text qualified as T
 import System.Environment (getArgs)
 
 import MiniRegex
+import MiniRegex.Backtrack.STVM (scanVMST)
 import MiniRegex.Engine (searchCountingBy)
 import MiniRegex.Examples (guildBook, surely)
-import MiniRegex.STVM (scanVMST)
 
 -- 🔬 Two hundred times, each with a fresh copy of the field. With
 --    "dates": findAll on the guild's sales log, ten times.

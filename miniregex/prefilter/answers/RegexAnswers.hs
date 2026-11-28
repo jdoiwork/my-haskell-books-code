@@ -16,8 +16,8 @@ import Data.List.NonEmpty (NonEmpty (..))
 import Data.Text (Text)
 import Data.Text qualified as T
 
-import MiniRegex.Cursor (Cursor (..), onwards)
-import MiniRegex.Syntax
+import MiniRegex.Match.Cursor (Cursor (..), onwards)
+import MiniRegex.Pattern.Syntax
 -- ANCHOR_END: head
 
 -- The design chapter's training

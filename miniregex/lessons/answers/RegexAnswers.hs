@@ -21,10 +21,10 @@ import Data.Text (Text)
 import Data.Text qualified as T
 
 import MiniRegex
-import MiniRegex.Prefilter
-import MiniRegex.Program
-import MiniRegex.Rules (fitsChar)
-import MiniRegex.Syntax
+import MiniRegex.Machine.Prefilter
+import MiniRegex.Machine.Program
+import MiniRegex.Match.Rules (fitsChar)
+import MiniRegex.Pattern.Syntax
 import MiniRegex.Types (Regex (..))
 import MiniRegex.Unicode (caseVariants)
 -- ANCHOR_END: head

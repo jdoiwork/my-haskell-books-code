@@ -18,10 +18,10 @@ library
   import:           shared
   exposed-modules:  MiniRegex
                     MiniRegex.Types
-                    MiniRegex.Syntax
+                    MiniRegex.Pattern.Syntax
                     MiniRegex.Engine
                     MiniRegex.Examples
-                    MiniRegex.Compat
+                    MiniRegex.Tools.Compat
                     RegexAnswers
   hs-source-dirs:   src answers
 

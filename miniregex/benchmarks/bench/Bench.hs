@@ -21,15 +21,15 @@ import Test.Tasty.Bench
 import MiniRegex
 import MiniRegex.Engine
   (Runner, scanShortFirst, scanSwitching, searchAtBy, searchCountingBy)
-import MiniRegex.Cursor (headOf)
+import MiniRegex.Match.Cursor (headOf)
 import MiniRegex.Examples
   (scanSwitchingAgain, scanSwitchingEach, surely, tallyOf)
 -- (engine is read only in MiniRegex: to set it, the field of Types)
 -- （MiniRegex の engine は読むだけ。書き換えるのは Types のフィールド）
 import MiniRegex.Types qualified as Types
-import MiniRegex.Bounded (scanBoundedAtTheDoor)
-import MiniRegex.PikeST (scanPikeST)
-import MiniRegex.STVM (scanVMST)
+import MiniRegex.Backtrack.Bounded (scanBoundedAtTheDoor)
+import MiniRegex.Linear.PikeST (scanPikeST)
+import MiniRegex.Backtrack.STVM (scanVMST)
 -- ANCHOR_END: imports
 
 -- ANCHOR: main

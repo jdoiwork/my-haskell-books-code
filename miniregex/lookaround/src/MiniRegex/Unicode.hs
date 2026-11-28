@@ -34,7 +34,7 @@ import Data.Map.Strict qualified as Map
 import Data.Text (Text)
 import Data.Text qualified as T
 
-import MiniRegex.Syntax (CharType (..), Property (..), Reach (..))
+import MiniRegex.Pattern.Syntax (CharType (..), Property (..), Reach (..))
 -- ANCHOR_END: imports
 
 -- ANCHOR: fold

@@ -19,7 +19,7 @@ import Data.Text (Text)
 import qualified Data.Text as T
 
 import qualified MiniRegex as M
-import MiniRegex.Groups (groupCount, groupNames)
+import MiniRegex.Pattern.Groups (groupCount, groupNames)
 import MiniRegex.Types (GaveUp (..), RegexError (..), tree)
 -- ANCHOR_END: head
 

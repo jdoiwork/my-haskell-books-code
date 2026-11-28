@@ -19,21 +19,21 @@ import Text.Regex.Pcre2 qualified as Pcre2
 
 
 import MiniRegex
-import MiniRegex.Compat
-import MiniRegex.Compile (compileTree, listing, programSize)
-import MiniRegex.Program (instructions)
+import MiniRegex.Tools.Compat
+import MiniRegex.Machine.Compile (compileTree, listing, programSize)
+import MiniRegex.Machine.Program (instructions)
 import MiniRegex.Engine
   ( nonEmptyAt, nonEmptyWithinBy, searchCounting, searchCountingBy
   , searchFromCont, searchFromList )
 import MiniRegex.Examples
-import MiniRegex.Groups (groupCount)
-import MiniRegex.Parser
-import MiniRegex.Pretty
-import MiniRegex.Syntax
+import MiniRegex.Pattern.Groups (groupCount)
+import MiniRegex.Pattern.Parser
+import MiniRegex.Pattern.Pretty
+import MiniRegex.Pattern.Syntax
 import MiniRegex.Types (program)
-import MiniRegex.STVM (scanVMST, scanVMSTFresh)
+import MiniRegex.Backtrack.STVM (scanVMST, scanVMSTFresh)
 import MiniRegex.Unicode (caseVariants, fold)
-import MiniRegex.VM (scanVM)
+import MiniRegex.Backtrack.VM (scanVM)
 import RegexAnswers
 -- ANCHOR_END: imports
 

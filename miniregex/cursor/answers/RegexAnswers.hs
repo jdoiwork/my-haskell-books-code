@@ -18,9 +18,9 @@ import Data.Text qualified as T
 import Data.Text.Internal.Search (indices)
 import Data.Text.Unsafe (lengthWord8, takeWord8)
 
-import MiniRegex.Cursor (Cursor, back, jumpTo, onwards, rest, step)
-import MiniRegex.Rules (fitsChar)
-import MiniRegex.Syntax
+import MiniRegex.Match.Cursor (Cursor, back, jumpTo, onwards, rest, step)
+import MiniRegex.Match.Rules (fitsChar)
+import MiniRegex.Pattern.Syntax
 -- ANCHOR_END: head
 
 -- The design chapter's training

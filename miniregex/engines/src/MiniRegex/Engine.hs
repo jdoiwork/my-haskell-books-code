@@ -47,21 +47,22 @@ import Data.Text (Text)
 import Data.Text qualified as T
 import Data.Text.Unsafe (lengthWord8)
 
-import MiniRegex.Candidates (ends)
-import MiniRegex.Caps
-import MiniRegex.Compile (compileTree, programLimit, programSize, showInst)
-import MiniRegex.Continuation (matchAt)
-import MiniRegex.Cursor hiding (before, rest)
-import MiniRegex.Groups (groupCount, groupNames)
-import MiniRegex.Parser (parsePattern)
-import MiniRegex.Pike (blocker)
-import MiniRegex.PikeST (scanPikeST)
-import MiniRegex.Program (Program, instructions)
-import MiniRegex.Prefilter (places)
-import MiniRegex.STVM (scanVMST)
-import MiniRegex.Syntax (Pattern)
+import MiniRegex.Match.Candidates (ends)
+import MiniRegex.Match.Caps
+import MiniRegex.Machine.Compile
+  (compileTree, programLimit, programSize, showInst)
+import MiniRegex.Match.Continuation (matchAt)
+import MiniRegex.Match.Cursor hiding (before, rest)
+import MiniRegex.Pattern.Groups (groupCount, groupNames)
+import MiniRegex.Pattern.Parser (parsePattern)
+import MiniRegex.Linear.Pike (blocker)
+import MiniRegex.Linear.PikeST (scanPikeST)
+import MiniRegex.Machine.Program (Program, instructions)
+import MiniRegex.Machine.Prefilter (places)
+import MiniRegex.Backtrack.STVM (scanVMST)
+import MiniRegex.Pattern.Syntax (Pattern)
 import MiniRegex.Types
-import MiniRegex.VM
+import MiniRegex.Backtrack.VM
 -- ANCHOR_END: imports
 
 -- ANCHOR: compile

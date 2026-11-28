@@ -43,10 +43,10 @@ import Data.Text qualified as T
 -- MiniRegex: the easy face, the quasi-quoters and the typed groups
 -- MiniRegex：使いやすい顔、準クォート、型付きのグループ
 import MiniRegex
-import MiniRegex.Quote (re, typed)
-import MiniRegex.Quoted (readInt)
-import MiniRegex.Typed (Part (..), TypedRegex)
-import MiniRegex.Typed qualified as Typed
+import MiniRegex.Tools.Quote (re, typed)
+import MiniRegex.Tools.Quoted (readInt)
+import MiniRegex.Tools.Typed (Part (..), TypedRegex)
+import MiniRegex.Tools.Typed qualified as Typed
 -- ANCHOR_END: head
 
 -- ANCHOR: page

@@ -16,7 +16,7 @@ module MiniRegex.Types
 import Data.Map.Strict (Map)
 import Data.Text (Text)
 
-import MiniRegex.Syntax (Pattern)
+import MiniRegex.Pattern.Syntax (Pattern)
 -- ANCHOR_END: imports
 
 -- ANCHOR: regex

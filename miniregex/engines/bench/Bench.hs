@@ -14,11 +14,11 @@ import Data.Text qualified as T
 import Test.Tasty.Bench
 
 import MiniRegex
+import MiniRegex.Backtrack.STVM (scanVMST)
 import MiniRegex.Engine (Runner, scanSwitching, searchCountingBy)
 import MiniRegex.Examples (findAllSlowly, surely, tallyOf, unpossessed)
-import MiniRegex.Pike (scanPike)
-import MiniRegex.PikeST (scanPikeST)
-import MiniRegex.STVM (scanVMST)
+import MiniRegex.Linear.Pike (scanPike)
+import MiniRegex.Linear.PikeST (scanPikeST)
 -- ANCHOR_END: imports
 
 -- ANCHOR: main

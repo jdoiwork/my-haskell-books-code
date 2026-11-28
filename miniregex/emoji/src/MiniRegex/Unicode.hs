@@ -34,9 +34,9 @@ import Data.Map.Strict qualified as Map
 import Data.Text (Text)
 import Data.Text qualified as T
 
-import MiniRegex.Syntax (CharType (..), Property (..), Reach (..))
+import MiniRegex.Pattern.Syntax (CharType (..), Property (..), Reach (..))
 -- ANCHOR: ucdimport
-import MiniRegex.Ucd (bidiClassNamed, binaryNamed, inTable)
+import MiniRegex.Unicode.Ucd (bidiClassNamed, binaryNamed, inTable)
 -- ANCHOR_END: ucdimport
 -- ANCHOR_END: imports
 

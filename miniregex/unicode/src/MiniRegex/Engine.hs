@@ -22,13 +22,13 @@ import Data.List.NonEmpty qualified as NE
 import Data.Map.Strict qualified as Map
 import Data.Text (Text)
 
-import MiniRegex.Candidates (ends)
-import MiniRegex.Caps
-import MiniRegex.Continuation (matchAt, run)
-import MiniRegex.Cursor
-import MiniRegex.Groups (groupCount, groupNames)
-import MiniRegex.Parser (parsePattern)
-import MiniRegex.Syntax
+import MiniRegex.Match.Candidates (ends)
+import MiniRegex.Match.Caps
+import MiniRegex.Match.Continuation (matchAt, run)
+import MiniRegex.Match.Cursor
+import MiniRegex.Pattern.Groups (groupCount, groupNames)
+import MiniRegex.Pattern.Parser (parsePattern)
+import MiniRegex.Pattern.Syntax
 import MiniRegex.Types
 -- ANCHOR_END: imports
 

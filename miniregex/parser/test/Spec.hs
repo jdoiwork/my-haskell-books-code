@@ -13,11 +13,11 @@ import Test.QuickCheck hiding (once)
 import Text.Regex.Pcre2 qualified as Pcre2
 
 import MiniRegex
-import MiniRegex.Compat
 import MiniRegex.Examples
-import MiniRegex.Parser
-import MiniRegex.Pretty
-import MiniRegex.Syntax
+import MiniRegex.Pattern.Parser
+import MiniRegex.Pattern.Pretty
+import MiniRegex.Pattern.Syntax
+import MiniRegex.Tools.Compat
 import RegexAnswers
 -- ANCHOR_END: imports
 

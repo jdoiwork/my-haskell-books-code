@@ -5,7 +5,7 @@
 module BadPattern where
 
 import MiniRegex
-import MiniRegex.Quote (re)
+import MiniRegex.Tools.Quote (re)
 
 -- 📅 A year and a month, with the ( of the month left open.
 -- 年と月。月の ( を閉じ忘れた

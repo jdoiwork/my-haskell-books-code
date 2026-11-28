@@ -18,12 +18,12 @@ library
   import:           shared
   exposed-modules:  MiniRegex
                     MiniRegex.Types
-                    MiniRegex.Syntax
-                    MiniRegex.Parser
-                    MiniRegex.Pretty
+                    MiniRegex.Pattern.Syntax
+                    MiniRegex.Pattern.Parser
+                    MiniRegex.Pattern.Pretty
                     MiniRegex.Engine
                     MiniRegex.Examples
-                    MiniRegex.Compat
+                    MiniRegex.Tools.Compat
                     RegexAnswers
   hs-source-dirs:   src answers
   -- The parser, and the names of the groups it has read

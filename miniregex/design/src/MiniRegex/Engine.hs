@@ -17,7 +17,7 @@ import Data.List.NonEmpty (NonEmpty (..))
 import Data.Text (Text)
 import Data.Text qualified as T
 
-import MiniRegex.Syntax
+import MiniRegex.Pattern.Syntax
 import MiniRegex.Types
 -- ANCHOR_END: imports
 

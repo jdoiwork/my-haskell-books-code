@@ -14,7 +14,7 @@ import Data.Text qualified as T
 
 import MiniRegex (isMatch)
 import MiniRegex.Examples (surely)
-import MiniRegex.Grapheme (clusters)
+import MiniRegex.Unicode.Grapheme (clusters)
 -- ANCHOR_END: head
 
 -- ANCHOR: reverse

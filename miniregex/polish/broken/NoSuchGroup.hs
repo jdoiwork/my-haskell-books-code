@@ -7,8 +7,8 @@ module NoSuchGroup where
 
 import Data.Text (Text)
 
-import MiniRegex.Quote (typed)
-import MiniRegex.Typed qualified as Typed
+import MiniRegex.Tools.Quote (typed)
+import MiniRegex.Tools.Typed qualified as Typed
 
 -- 📅 The year of the first date in a line.
 -- 1行の中の、最初の日付の年

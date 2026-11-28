@@ -17,42 +17,42 @@ import Text.Regex.Pcre2 qualified as Pcre2
 
 
 import MiniRegex hiding (engine, source)
-import MiniRegex.Compat
-import MiniRegex.Compile (compileTree, listing, programSize)
 import MiniRegex.Engine
   ( nonEmptyAt, nonEmptyWithinBy, scanSwitching, searchCounting
   , searchCountingBy, searchFrom, searchWithin
   , searchFromCont, searchFromList, budgetFor )
-import MiniRegex.Pike (scanPike)
-import MiniRegex.PikeST (scanPikeST)
-import MiniRegex.Program (instructions)
-import MiniRegex.Program qualified as Prog
-import MiniRegex.Race (findRacing, findRacingWithin)
+import MiniRegex.Linear.Pike (scanPike)
+import MiniRegex.Linear.PikeST (scanPikeST)
+import MiniRegex.Machine.Compile (compileTree, listing, programSize)
+import MiniRegex.Machine.Program (instructions)
+import MiniRegex.Machine.Program qualified as Prog
+import MiniRegex.Machine.Race (findRacing, findRacingWithin)
+import MiniRegex.Tools.Compat
 -- ANCHOR: prefilterimport
-import MiniRegex.Prefilter
+import MiniRegex.Machine.Prefilter
   ( Lead (..), Prefilter (..), Start (..), innerOf, kmpPlaces, kmpTable
   , literalsOf, textPlaces )
 -- ANCHOR_END: prefilterimport
 import Data.Text.Unsafe (lengthWord8)
-import MiniRegex.Cursor
+import MiniRegex.Match.Cursor
   (Cursor, at, back, before, byte, cursorAt, rest, stepOver, taken)
 import Data.Foldable (toList)
 import Data.Maybe (isJust)
 import MiniRegex.Examples
-import MiniRegex.Groups (calls, groupCount)
-import MiniRegex.Parser
-import MiniRegex.Pretty
-import MiniRegex.Syntax
+import MiniRegex.Pattern.Groups (calls, groupCount)
+import MiniRegex.Pattern.Parser
+import MiniRegex.Pattern.Pretty
+import MiniRegex.Pattern.Syntax
 import MiniRegex.Types (Regex (..), program)
-import MiniRegex.Bounded
+import MiniRegex.Backtrack.Bounded
   (boundedFits, canBound, scanBounded, scanBoundedAtTheDoor)
-import MiniRegex.STVM (scanVMST, scanVMSTFresh)
+import MiniRegex.Backtrack.STVM (scanVMST, scanVMSTFresh)
 import MiniRegex.Unicode (caseVariants, fold)
-import MiniRegex.VM (scanVM)
+import MiniRegex.Backtrack.VM (scanVM)
 -- ANCHOR: emojiimports
-import MiniRegex.Cursor (headOf)
-import MiniRegex.Grapheme
-import MiniRegex.Ucd
+import MiniRegex.Match.Cursor (headOf)
+import MiniRegex.Unicode.Grapheme
+import MiniRegex.Unicode.Ucd
   ( GraphemeBreak (..), Conjunct (..), bidiClassNamed, binaryNamed
   , conjunct, graphemeBreak, isExtendedPictographic )
 import Data.Array.Unboxed qualified as U
@@ -61,7 +61,7 @@ import Data.Text.IO qualified as TIO
 import Numeric (readHex)
 -- ANCHOR_END: emojiimports
 -- ANCHOR: dfaimports
-import MiniRegex.LazyDFA
+import MiniRegex.Linear.LazyDFA
   (canDfa, dfaFind, dfaFindAll, dfaFor, othersLimit, reversePattern)
 import Data.Maybe (fromMaybe)
 -- ANCHOR_END: dfaimports
@@ -78,7 +78,7 @@ import Neighbor qualified
 import NeighborMini qualified
 -- ANCHOR_END: neighborimports
 -- ANCHOR: portableimports
-import MiniRegex.Portable (countGold, datesIn, firstWord, salesIn)
+import MiniRegex.Tools.Portable (countGold, datesIn, firstWord, salesIn)
 import Text.Regex.TDFA qualified as TDFA
 -- ANCHOR_END: portableimports
 -- ANCHOR_END: imports

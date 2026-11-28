@@ -18,8 +18,8 @@ import Data.List.NonEmpty (NonEmpty (..))
 import Data.Text (Text)
 import Data.Text qualified as T
 
-import MiniRegex.Parser (parsePattern)
-import MiniRegex.Syntax
+import MiniRegex.Pattern.Parser (parsePattern)
+import MiniRegex.Pattern.Syntax
 import MiniRegex.Types
 -- ANCHOR_END: imports
 

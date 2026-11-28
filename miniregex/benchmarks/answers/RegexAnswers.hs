@@ -16,9 +16,9 @@ import Data.Text (Text)
 import Data.Text qualified as T
 
 import MiniRegex
-import MiniRegex.Bounded (visitedCapacity)
-import MiniRegex.Program (instructions)
-import MiniRegex.Syntax
+import MiniRegex.Backtrack.Bounded (visitedCapacity)
+import MiniRegex.Machine.Program (instructions)
+import MiniRegex.Pattern.Syntax
 import MiniRegex.Types (program)
 -- ANCHOR_END: head
 

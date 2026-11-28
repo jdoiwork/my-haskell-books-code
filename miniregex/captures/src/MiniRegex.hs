@@ -49,7 +49,7 @@ import Data.Text (Text)
 import Data.Text qualified as T
 
 import MiniRegex.Engine (compilePattern, nonEmptyAt, searchFrom)
-import MiniRegex.Template (Template, expand, template)
+import MiniRegex.Pattern.Template (Template, expand, template)
 import MiniRegex.Types hiding (source)
 import MiniRegex.Types qualified as Types
 -- ANCHOR_END: imports

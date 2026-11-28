@@ -18,7 +18,7 @@ import Data.Text qualified as T
 import Data.Text.Foreign (lengthWord8)
 
 import MiniRegex
-import MiniRegex.Syntax
+import MiniRegex.Pattern.Syntax
 -- ANCHOR_END: head
 
 -- The design chapter's training

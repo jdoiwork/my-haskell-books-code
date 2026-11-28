@@ -54,12 +54,12 @@ import Data.Text qualified as T
 import Data.Text.IO qualified as TIO
 
 import MiniRegex
-import MiniRegex.Candidates (ends)
-import MiniRegex.Compile (listing)
-import MiniRegex.Cursor (Cursor (..))
 import MiniRegex.Engine (searchCounting)
-import MiniRegex.Parser (parsePattern)
-import MiniRegex.Pretty (drawPattern)
+import MiniRegex.Machine.Compile (listing)
+import MiniRegex.Match.Candidates (ends)
+import MiniRegex.Match.Cursor (Cursor (..))
+import MiniRegex.Pattern.Parser (parsePattern)
+import MiniRegex.Pattern.Pretty (drawPattern)
 import MiniRegex.Types (program, tree)
 -- ANCHOR_END: imports
 

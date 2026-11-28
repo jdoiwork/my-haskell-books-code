@@ -21,11 +21,11 @@ import Data.Maybe (listToMaybe, mapMaybe)
 import Data.List.NonEmpty qualified as NE
 import Data.Text (Text)
 
-import MiniRegex.Candidates (ends)
-import MiniRegex.Continuation (matchAt)
-import MiniRegex.Cursor
-import MiniRegex.Parser (parsePattern)
-import MiniRegex.Syntax
+import MiniRegex.Match.Candidates (ends)
+import MiniRegex.Match.Continuation (matchAt)
+import MiniRegex.Match.Cursor
+import MiniRegex.Pattern.Parser (parsePattern)
+import MiniRegex.Pattern.Syntax
 import MiniRegex.Types
 -- ANCHOR_END: imports
 

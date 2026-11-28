@@ -18,19 +18,19 @@ library
   import:           shared
   exposed-modules:  MiniRegex
                     MiniRegex.Types
-                    MiniRegex.Syntax
-                    MiniRegex.Parser
-                    MiniRegex.Pretty
-                    MiniRegex.Groups
-                    MiniRegex.Cursor
-                    MiniRegex.Caps
-                    MiniRegex.Rules
-                    MiniRegex.Candidates
-                    MiniRegex.Continuation
+                    MiniRegex.Pattern.Syntax
+                    MiniRegex.Pattern.Parser
+                    MiniRegex.Pattern.Pretty
+                    MiniRegex.Pattern.Groups
+                    MiniRegex.Match.Cursor
+                    MiniRegex.Match.Caps
+                    MiniRegex.Match.Rules
+                    MiniRegex.Match.Candidates
+                    MiniRegex.Match.Continuation
                     MiniRegex.Engine
-                    MiniRegex.Template
+                    MiniRegex.Pattern.Template
                     MiniRegex.Examples
-                    MiniRegex.Compat
+                    MiniRegex.Tools.Compat
                     RegexAnswers
   hs-source-dirs:   src answers
   -- The parser, and the names of the groups it has read

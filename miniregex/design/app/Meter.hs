@@ -14,7 +14,7 @@ import Data.Text.IO qualified as TIO
 import System.Environment (getArgs)
 import Text.Printf (printf)
 
-import MiniRegex.Compat
+import MiniRegex.Tools.Compat
 -- ANCHOR_END: imports
 
 -- ANCHOR: main

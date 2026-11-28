@@ -20,11 +20,11 @@ import Data.Text (Text)
 import Data.Text qualified as T
 
 import MiniRegex
-import MiniRegex.Cursor (cursorAt, step)
-import MiniRegex.Program (Inst (Assert, IfStill, Jmp, Split, Take))
-import MiniRegex.Program qualified as Program
-import MiniRegex.Rules (fitsChar, holds)
-import MiniRegex.Syntax
+import MiniRegex.Machine.Program (Inst (Assert, IfStill, Jmp, Split, Take))
+import MiniRegex.Machine.Program qualified as Program
+import MiniRegex.Match.Cursor (cursorAt, step)
+import MiniRegex.Match.Rules (fitsChar, holds)
+import MiniRegex.Pattern.Syntax
 import MiniRegex.Types (program)
 -- ANCHOR_END: head
 
