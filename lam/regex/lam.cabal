@@ -16,32 +16,32 @@ common shared
 -- ANCHOR: lib
 library
   import:           shared
-  exposed-modules:  Lam.Source.Syntax
-                    Lam.Source.Pretty
-                    Lam.Examples
-                    Lam.Source.Parser
-                    Lam.Run.Eval
-                    Lam.Typing.Types
-                    Lam.Run.Program
-                    Lam.Typing.Data
-                    Lam.Library.Builtins
-                    Lam.Library.Prelude
-                    Lam.Run.Repl
-                    Lam.Source.Sugar
-                    Lam.Library.Float
-                    Lam.Typing.Class
-                    Lam.Text.Json
-                    Lam.Library.Stdlib
-                    Lam.Library.Format
-                    Lam.Typing.Module
+  exposed-modules:  Lam.Effect.Files
                     Lam.Effect.Io
                     Lam.Effect.World
-                    Lam.Text.Clock
-                    Lam.Effect.Files
-                    Lam.Text.Utf8
+                    Lam.Examples
+                    Lam.Library.Builtins
+                    Lam.Library.Float
+                    Lam.Library.Format
+                    Lam.Library.Prelude
+                    Lam.Library.Stdlib
+                    Lam.Run.Eval
+                    Lam.Run.Program
+                    Lam.Run.Repl
+                    Lam.Source.Parser
+                    Lam.Source.Pretty
+                    Lam.Source.Sugar
+                    Lam.Source.Syntax
                     Lam.Text.Bytes
+                    Lam.Text.Clock
+                    Lam.Text.Json
                     Lam.Text.Pcre
                     Lam.Text.Regex
+                    Lam.Text.Utf8
+                    Lam.Typing.Class
+                    Lam.Typing.Data
+                    Lam.Typing.Module
+                    Lam.Typing.Types
   hs-source-dirs:   src
   -- ANCHOR: deps
   build-depends:

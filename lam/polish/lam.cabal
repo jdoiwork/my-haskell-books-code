@@ -16,15 +16,15 @@ common shared
 -- ANCHOR: lib
 library
   import:           shared
-  exposed-modules:  Lam.Source.Syntax
-                    Lam.Source.Pretty
-                    Lam.Examples
-                    Lam.Source.Parser
-                    Lam.Run.Eval
-                    Lam.Typing.Types
-                    Lam.Run.Program
+  exposed-modules:  Lam.Examples
                     Lam.Library.Prelude
+                    Lam.Run.Eval
+                    Lam.Run.Program
                     Lam.Run.Repl
+                    Lam.Source.Parser
+                    Lam.Source.Pretty
+                    Lam.Source.Syntax
+                    Lam.Typing.Types
   hs-source-dirs:   src
   -- ANCHOR: deps
   build-depends:

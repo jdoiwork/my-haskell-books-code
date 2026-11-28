@@ -16,11 +16,11 @@ common shared
 -- ANCHOR: lib
 library
   import:           shared
-  exposed-modules:  Lam.Source.Syntax
-                    Lam.Source.Pretty
+  exposed-modules:  Lam.Answers
                     Lam.Examples
                     Lam.Source.Parser
-                    Lam.Answers
+                    Lam.Source.Pretty
+                    Lam.Source.Syntax
   hs-source-dirs:   src answers
   -- ANCHOR: deps
   build-depends:
