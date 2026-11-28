@@ -16,7 +16,8 @@ common shared
 -- ANCHOR: lib
 library
   import:           shared
-  exposed-modules:  Lam.Answers
+  exposed-modules:  Lam.Source.Syntax
+                    Lam.Answers
                     Lam.Examples
                     Lam.Library.Builtins
                     Lam.Library.Prelude
@@ -25,7 +26,6 @@ library
                     Lam.Run.Repl
                     Lam.Source.Parser
                     Lam.Source.Pretty
-                    Lam.Source.Syntax
                     Lam.Typing.Data
                     Lam.Typing.Types
   hs-source-dirs:   src answers

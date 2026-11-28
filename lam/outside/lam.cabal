@@ -16,7 +16,8 @@ common shared
 -- ANCHOR: lib
 library
   import:           shared
-  exposed-modules:  Lam.Effect.Files
+  exposed-modules:  Lam.Source.Syntax
+                    Lam.Effect.Files
                     Lam.Effect.Io
                     Lam.Effect.Outside
                     Lam.Effect.Sqlite
@@ -33,7 +34,6 @@ library
                     Lam.Source.Parser
                     Lam.Source.Pretty
                     Lam.Source.Sugar
-                    Lam.Source.Syntax
                     Lam.Text.Bytes
                     Lam.Text.Clock
                     Lam.Text.Decode

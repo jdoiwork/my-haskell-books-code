@@ -16,7 +16,8 @@ common shared
 -- ANCHOR: lib
 library
   import:           shared
-  exposed-modules:  Lam.Async.Concurrent
+  exposed-modules:  Lam.Source.Syntax
+                    Lam.Async.Concurrent
                     Lam.Effect.Files
                     Lam.Effect.Guard
                     Lam.Effect.Io
@@ -36,7 +37,6 @@ library
                     Lam.Source.Parser
                     Lam.Source.Pretty
                     Lam.Source.Sugar
-                    Lam.Source.Syntax
                     Lam.Text.Bytes
                     Lam.Text.Clock
                     Lam.Text.Decode

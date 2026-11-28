@@ -19,7 +19,8 @@ common shared
 -- ANCHOR: library
 library
   import:           shared
-  exposed-modules:  ShelfAnswers.Model.LookBack
+  exposed-modules:  Tsundoku.Types
+                    ShelfAnswers.Model.LookBack
                     ShelfAnswers.Model.Podcast
                     ShelfAnswers.Progress.ColorBar
                     ShelfAnswers.Progress.FirstUnread
@@ -46,7 +47,6 @@ library
                     Tsundoku.Shelf.Rows
                     Tsundoku.Shelf.Sqlite
                     Tsundoku.Toc.Outline
-                    Tsundoku.Types
   hs-source-dirs:   src answers
   -- ANCHOR: deps
   -- unicode-show: to show Japanese as it is in GHCi (uprint)

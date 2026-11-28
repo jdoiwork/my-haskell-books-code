@@ -20,8 +20,8 @@ common shared
 
 library
   import:           shared
-  exposed-modules:  EmojiAnswers
-                    MiniRegex
+  exposed-modules:  MiniRegex
+                    EmojiAnswers
                     MiniRegex.Backtrack.Bounded
                     MiniRegex.Backtrack.STVM
                     MiniRegex.Backtrack.Stack

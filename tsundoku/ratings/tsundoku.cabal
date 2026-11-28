@@ -18,7 +18,8 @@ common shared
 
 library
   import:           shared
-  exposed-modules:  ShelfAnswers.Model.LookBack
+  exposed-modules:  Tsundoku.Types
+                    ShelfAnswers.Model.LookBack
                     ShelfAnswers.Model.Podcast
                     ShelfAnswers.Progress.ColorBar
                     ShelfAnswers.Progress.FirstUnread
@@ -35,7 +36,6 @@ library
                     Tsundoku.Rating.Chart
                     Tsundoku.Rating.Ranking
                     Tsundoku.Reading
-                    Tsundoku.Types
   hs-source-dirs:   src answers
   -- unicode-show: to show Japanese as it is in GHCi (uprint)
   -- unicode-show：GHCi で日本語をそのまま見せるため（uprint）

@@ -15,10 +15,10 @@ common shared
 
 library
   import:           shared
-  exposed-modules:  Lam.Answers
+  exposed-modules:  Lam.Source.Syntax
+                    Lam.Answers
                     Lam.Examples
                     Lam.Source.Pretty
-                    Lam.Source.Syntax
   hs-source-dirs:   src answers
 
 test-suite lam-test
