@@ -13,10 +13,10 @@ import Data.Text (Text)
 import qualified Data.Text as T
 import System.FilePath (takeDirectory, (<.>), (</>))
 
-import Lam.Check (columnToIndex, wordAt)
-import Lam.Module (Files (..))
-import Lam.Program (Session)
-import Lam.Repl (completions)
+import Lam.Run.Program (Session)
+import Lam.Run.Repl (completions)
+import Lam.Tool.Check (columnToIndex, wordAt)
+import Lam.Typing.Module (Files (..))
 
 -- ANCHOR: completeAt
 -- ⌨️ Step 2: the names to offer at a place: those of the session (the
@@ -66,8 +66,8 @@ definitionAt files file source line column =
     plain word = T.takeWhileEnd (/= '.') word
 
 -- 📏 The line that defines x: it starts with x, then a space, a : or
---    a = (as definitionLine of Lam.Check, but Nothing if none).
--- x を定義する行（Lam.Check の definitionLine と同じ。なければ Nothing）
+--    a = (as definitionLine of Lam.Tool.Check, but Nothing if none).
+-- x を定義する行（Lam.Tool.Check の definitionLine と同じ。なければ Nothing）
 definedIn :: Text -> Text -> Maybe Int
 definedIn x source = listToMaybe
   [ n | (n, l) <- zip [1 ..] (T.lines source)

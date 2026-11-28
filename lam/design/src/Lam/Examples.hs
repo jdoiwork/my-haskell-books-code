@@ -9,7 +9,7 @@ module Lam.Examples
   , adder
   ) where
 
-import Lam.Syntax
+import Lam.Source.Syntax
 -- ANCHOR_END: head
 
 -- ANCHOR: double

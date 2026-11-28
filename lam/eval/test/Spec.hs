@@ -8,11 +8,11 @@ import Test.Hspec
 import Test.QuickCheck
 
 import Lam.Answers
-import Lam.Eval
 import Lam.Examples
-import Lam.Parser
-import Lam.Repl
-import Lam.Syntax
+import Lam.Run.Eval
+import Lam.Run.Repl
+import Lam.Source.Parser
+import Lam.Source.Syntax
 
 -- 🧮 Parse, evaluate, and show (or show the error).
 -- 読んで、計算して、見せる（またはエラーを見せる）

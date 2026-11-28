@@ -10,9 +10,9 @@ module Lam.Answers
 import qualified Data.Text as T
 import System.Timeout (timeout)
 
-import Lam.Eval
-import Lam.Files (outcomeValue)
-import Lam.Io (Handler)
+import Lam.Effect.Files (outcomeValue)
+import Lam.Effect.Io (Handler)
+import Lam.Run.Eval
 
 -- ANCHOR: withTimeout
 -- ⏳ Step 4: a handler around a handler, that gives each command some

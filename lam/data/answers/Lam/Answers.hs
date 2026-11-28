@@ -14,10 +14,10 @@ import qualified Data.Map as Map
 import Data.Text (Text)
 import Text.Megaparsec (many, notFollowedBy, optional, sepBy1)
 
-import Lam.Parser
-import Lam.Program
-import Lam.Syntax
-import Lam.Types
+import Lam.Run.Program
+import Lam.Source.Parser
+import Lam.Source.Syntax
+import Lam.Typing.Types
 -- ANCHOR_END: head
 
 -- ANCHOR: missing

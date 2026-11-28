@@ -17,12 +17,12 @@ import System.Exit (ExitCode (..), exitWith)
 import System.FilePath (splitSearchPath)
 import System.IO (stderr)
 
-import Lam.Module (Files, diskFiles, importAt, loadProgram, runProgram)
-import Lam.Prelude (preludeSession)
-import Lam.Program (Ending (..), Session (..))
-import qualified Lam.Program as Program
-import Lam.Repl (Input (..), endingText, parseInput, step)
-import Lam.World (realWorld)
+import Lam.Effect.World (realWorld)
+import Lam.Library.Prelude (preludeSession)
+import Lam.Run.Program (Ending (..), Session (..))
+import qualified Lam.Run.Program as Program
+import Lam.Run.Repl (Input (..), endingText, parseInput, step)
+import Lam.Typing.Module (Files, diskFiles, importAt, loadProgram, runProgram)
 
 main :: IO ()
 main = do

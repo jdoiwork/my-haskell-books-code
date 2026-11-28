@@ -8,8 +8,8 @@ module Lam.Answers
 
 import Control.Concurrent.STM (atomically, orElse)
 
-import Lam.Eval (Chan, Value)
-import Lam.Io (recvSTM)
+import Lam.Effect.Io (recvSTM)
+import Lam.Run.Eval (Chan, Value)
 
 -- ANCHOR: selectAny
 -- 🔀 Step 3: select. Wait on several channels at once, and take the

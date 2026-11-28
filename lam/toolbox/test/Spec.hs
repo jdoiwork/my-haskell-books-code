@@ -25,7 +25,7 @@ import System.Timeout (timeout)
 
 import Data.Either (isLeft, isRight)
 
-import Lam.Module
+import Lam.Typing.Module
 import Data.Void (Void)
 import Text.Megaparsec (ParseErrorBundle, eof)
 import Data.Functor.Identity (Identity, runIdentity)
@@ -39,34 +39,35 @@ import Data.Time (UTCTime, diffUTCTime, getCurrentTime)
 import Data.Time.Clock.POSIX (utcTimeToPOSIXSeconds)
 import Data.Time.Format.ISO8601 (iso8601ParseM)
 import System.Random (mkStdGen)
-import Lam.Format (groupDigits, padLeft, padRight, center, zeroPad)
-import Lam.Builtins (preludeConstructors)
-import Lam.Stdlib (splitOn)
-import Lam.Json (fromAeson, toAeson)
-import Lam.Parser hiding (parseExpr)
-import qualified Lam.Parser as P
-import Lam.Prelude
-import Lam.Pretty
-import Lam.Program
-import Lam.Repl
-import Lam.Sugar (builtinOperators)
-import Lam.Syntax
-import Lam.Types
-import Lam.World
-import Lam.Eval (Exchange (..), Cell (..), OpenMode (..), Request (..), Value (..),
-                 ShellCommand (..), renderValue)
-import Lam.Shell (displayWidth, quoteWord, stripStyles)
-import Lam.Server (webRequest)
-import Lam.Bundle
-import Lam.Settings (allowedOnDryRun, loadSettings, readSettings)
-import Lam.Toolbox (csvLines, numberedRows, tomlLine)
+import Lam.Library.Format (groupDigits, padLeft, padRight, center, zeroPad)
+import Lam.Library.Builtins (preludeConstructors)
+import Lam.Library.Stdlib (splitOn)
+import Lam.Text.Json (fromAeson, toAeson)
+import Lam.Source.Parser hiding (parseExpr)
+import qualified Lam.Source.Parser as P
+import Lam.Library.Prelude
+import Lam.Source.Pretty
+import Lam.Run.Program
+import Lam.Run.Repl
+import Lam.Source.Sugar (builtinOperators)
+import Lam.Source.Syntax
+import Lam.Typing.Types
+import Lam.Effect.World
+import Lam.Run.Eval
+  (Exchange (..), Cell (..), OpenMode (..), Request (..), Value (..),
+   ShellCommand (..), renderValue)
+import Lam.Effect.Shell (displayWidth, quoteWord, stripStyles)
+import Lam.Effect.Server (webRequest)
+import Lam.Tool.Bundle
+import Lam.Effect.Settings (allowedOnDryRun, loadSettings, readSettings)
+import Lam.Library.Toolbox (csvLines, numberedRows, tomlLine)
 import Lam.Answers (listIncluded, mayRun, readRules)
-import Lam.Sqlite
-import Lam.Guard
-import Lam.OneLiner
-import Lam.Cli
-import Lam.Utf8 (Decoding (..), decodeWith, hexOf)
-import Lam.Pcre (Cut (..), Regex (..), compileRegex)
+import Lam.Effect.Sqlite
+import Lam.Effect.Guard
+import Lam.Tool.OneLiner
+import Lam.Tool.Cli
+import Lam.Text.Utf8 (Decoding (..), decodeWith, hexOf)
+import Lam.Text.Pcre (Cut (..), Regex (..), compileRegex)
 import Data.List.NonEmpty (NonEmpty ((:|)))
 import qualified Crypto.Hash.SHA256 as Sha
 import Data.IORef (modifyIORef', newIORef, readIORef)
@@ -5379,11 +5380,11 @@ main = hspec $ do
             , "                  , IO.allOk [job \"d\" 1 true] ]"
             , "  print r2" ]
       -- b fails at 100, and a (still asleep until 300) is cancelled,
-      -- as in the real world: the jobs take turns now (Lam.Scheduler).
+      -- as in the real world: the jobs take turns now (Lam.Async.Scheduler).
       -- c fails, but d is a job of IO.allN, not of that IO.allOk: it
       -- runs.
       -- b は 100 で失敗し、（300 まで寝ている）a は取り消される。本物の
-      -- 世界と同じ：仕事は順番に動くようになった（Lam.Scheduler）。c も
+      -- 世界と同じ：仕事は順番に動くようになった（Lam.Async.Scheduler）。c も
       -- 失敗するが、d は IO.allN の仕事で、その IO.allOk の仕事ではない
       outputOf w2 `shouldBe`
         "b\nErr \"b\"\nc\nd\n[Err \"c\", Ok [\"d\"]]\n"

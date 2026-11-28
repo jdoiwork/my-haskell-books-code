@@ -10,7 +10,7 @@ module Lam.Answers
 import Data.Text (Text)
 import qualified Data.Text as T
 
-import Lam.TestRun (Report (..))
+import Lam.Tool.TestRun (Report (..))
 
 -- ANCHOR: matching
 -- 🔎 Step 3: lam test --match text. Keep only the tests whose names

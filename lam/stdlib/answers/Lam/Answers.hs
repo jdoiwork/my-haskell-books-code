@@ -12,10 +12,10 @@ module Lam.Answers
 import qualified Data.Map as Map
 import qualified Data.Text as T
 
-import Lam.Builtins
-import Lam.Eval
-import Lam.Program (Session (..))
-import Lam.Types
+import Lam.Library.Builtins
+import Lam.Run.Eval
+import Lam.Run.Program (Session (..))
+import Lam.Typing.Types
 
 -- ANCHOR: indexOf
 -- 🔎 Step 4: where a text first comes in a string, counted in letters

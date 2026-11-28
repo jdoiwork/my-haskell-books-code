@@ -13,10 +13,10 @@ import Data.Text (Text)
 import qualified Data.Text as T
 import System.FilePath (normalise, takeDirectory, (<.>), (</>))
 
-import Lam.Module (Files (..))
-import Lam.Parser (program, runLamParser)
-import Lam.Program (Module (..), Session (..))
-import Lam.Syntax
+import Lam.Run.Program (Module (..), Session (..))
+import Lam.Source.Parser (program, runLamParser)
+import Lam.Source.Syntax
+import Lam.Typing.Module (Files (..))
 
 -- ANCHOR: graph
 -- 🕸️ Each file (by its module's name, or by its path if it is the

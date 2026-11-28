@@ -9,11 +9,11 @@ import Data.Text (Text)
 import Test.Hspec
 import Test.QuickCheck
 
-import Lam.Eval
-import Lam.Parser
-import Lam.Pretty
-import Lam.Syntax
-import Lam.Types
+import Lam.Run.Eval
+import Lam.Source.Parser
+import Lam.Source.Pretty
+import Lam.Source.Syntax
+import Lam.Typing.Types
 import Review.Optimize
 -- ANCHOR_END: head
 

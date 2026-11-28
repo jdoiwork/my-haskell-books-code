@@ -3,8 +3,8 @@ name:          lam
 version:       0.33.0.0
 build-type:    Simple
 -- ANCHOR: runtimeFile
--- The runtimes of lam to-js and lam to-python, put inside lam (Lam.ToJs,
--- Lam.ToPython).
+-- The runtimes of lam to-js and lam to-python, put inside lam
+-- (Lam.Compile.ToJs, Lam.Compile.ToPython).
 -- lam to-js と lam to-python のランタイム。lam の中に入れる
 extra-source-files: runtime/lam.mjs
                     runtime/lam.py
@@ -23,59 +23,59 @@ common shared
 -- ANCHOR: lib
 library
   import:           shared
-  exposed-modules:  Lam.Syntax
-                    Lam.Pretty
+  exposed-modules:  Lam.Source.Syntax
+                    Lam.Source.Pretty
                     Lam.Examples
-                    Lam.Parser
-                    Lam.Eval
-                    Lam.Types
-                    Lam.Program
-                    Lam.Data
-                    Lam.Builtins
-                    Lam.Prelude
-                    Lam.Repl
-                    Lam.Sugar
-                    Lam.Float
-                    Lam.Class
-                    Lam.Json
-                    Lam.Stdlib
-                    Lam.Format
-                    Lam.Module
-                    Lam.Io
-                    Lam.World
-                    Lam.Clock
-                    Lam.Files
-                    Lam.Utf8
-                    Lam.Bytes
-                    Lam.MiniRegex
-                    Lam.Regex
-                    Lam.Parsing
-                    Lam.Decode
-                    Lam.Outside
-                    Lam.Sqlite
-                    Lam.Guard
-                    Lam.Cli
-                    Lam.Shell
-                    Lam.OneLiner
-                    Lam.Concurrent
-                    Lam.Scheduler
-                    Lam.Channels
-                    Lam.Server
-                    Lam.Bundle
-                    Lam.Toolbox
-                    Lam.Settings
-                    Lam.Testing
-                    Lam.TestRun
-                    Lam.Check
-                    Lam.Lsp
-                    Lam.Core
+                    Lam.Source.Parser
+                    Lam.Run.Eval
+                    Lam.Typing.Types
+                    Lam.Run.Program
+                    Lam.Typing.Data
+                    Lam.Library.Builtins
+                    Lam.Library.Prelude
+                    Lam.Run.Repl
+                    Lam.Source.Sugar
+                    Lam.Library.Float
+                    Lam.Typing.Class
+                    Lam.Text.Json
+                    Lam.Library.Stdlib
+                    Lam.Library.Format
+                    Lam.Typing.Module
+                    Lam.Effect.Io
+                    Lam.Effect.World
+                    Lam.Text.Clock
+                    Lam.Effect.Files
+                    Lam.Text.Utf8
+                    Lam.Text.Bytes
+                    Lam.Text.MiniRegex
+                    Lam.Text.Regex
+                    Lam.Text.Parsing
+                    Lam.Text.Decode
+                    Lam.Effect.Outside
+                    Lam.Effect.Sqlite
+                    Lam.Effect.Guard
+                    Lam.Tool.Cli
+                    Lam.Effect.Shell
+                    Lam.Tool.OneLiner
+                    Lam.Async.Concurrent
+                    Lam.Async.Scheduler
+                    Lam.Async.Channels
+                    Lam.Effect.Server
+                    Lam.Tool.Bundle
+                    Lam.Library.Toolbox
+                    Lam.Effect.Settings
+                    Lam.Effect.Testing
+                    Lam.Tool.TestRun
+                    Lam.Tool.Check
+                    Lam.Tool.Lsp
+                    Lam.Compile.Core
                     -- ANCHOR: toPythonModules
-                    Lam.Backend
-                    Lam.ToJs
-                    Lam.ToPython
+                    Lam.Compile.Backend
+                    Lam.Compile.ToJs
+                    Lam.Compile.ToPython
                     -- ANCHOR_END: toPythonModules
                     -- ANCHOR: fastModule
-                    Lam.Fast
+                    Lam.Library.Fast
                     -- ANCHOR_END: fastModule
                     -- The answers of the training
                     -- トレーニングの解答

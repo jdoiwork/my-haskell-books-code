@@ -11,8 +11,8 @@ module Lam.Answers
 import qualified Data.Text as T
 import Text.Megaparsec (sepBy1, try)
 
-import Lam.Parser (Parser, name, symbol)
-import Lam.Syntax
+import Lam.Source.Parser (Parser, name, symbol)
+import Lam.Source.Syntax
 -- ANCHOR_END: head
 
 -- ANCHOR: shortRecord

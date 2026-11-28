@@ -6,8 +6,8 @@ module Lam.Answers
   ( roundTrips
   ) where
 
-import Lam.Float (readFloat)
-import Lam.Pretty (showFloat)
+import Lam.Library.Float (readFloat)
+import Lam.Source.Pretty (showFloat)
 
 -- ANCHOR: roundTrips
 -- 🔁 Step 4: a Float shown with showFloat is read back by readFloat

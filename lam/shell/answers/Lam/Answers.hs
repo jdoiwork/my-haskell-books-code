@@ -11,7 +11,7 @@ import Data.Char (isAlphaNum)
 import Data.Text (Text)
 import qualified Data.Text as T
 
-import Lam.Eval (ShellCommand (..))
+import Lam.Run.Eval (ShellCommand (..))
 
 -- ANCHOR: shQuote
 -- 🪶 Step 3: a word as sh reads it back. A plain word as it is; any

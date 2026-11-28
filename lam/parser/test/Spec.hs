@@ -9,9 +9,9 @@ import Test.QuickCheck
 
 import Lam.Answers
 import Lam.Examples
-import Lam.Parser
-import Lam.Pretty
-import Lam.Syntax
+import Lam.Source.Parser
+import Lam.Source.Pretty
+import Lam.Source.Syntax
 import PrettyDraft (renderDraft)
 -- ANCHOR_END: head
 

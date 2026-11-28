@@ -20,7 +20,7 @@ import System.Timeout (timeout)
 
 import Data.Either (isLeft, isRight)
 
-import Lam.Module
+import Lam.Typing.Module
 import Data.Void (Void)
 import Text.Megaparsec (ParseErrorBundle, eof)
 import Data.Functor.Identity (Identity, runIdentity)
@@ -28,20 +28,20 @@ import Control.Monad.State.Strict (modify, runState)
 import Data.Maybe (fromMaybe)
 import System.Directory (doesDirectoryExist, doesFileExist, listDirectory)
 import System.FilePath (dropExtension, splitSearchPath, takeExtension, (</>))
-import Lam.Format (groupDigits, padLeft, padRight, center, zeroPad)
-import Lam.Builtins (preludeConstructors)
-import Lam.Stdlib (splitOn)
-import Lam.Json (fromAeson, toAeson)
-import Lam.Parser hiding (parseExpr)
-import qualified Lam.Parser as P
-import Lam.Prelude
-import Lam.Pretty
-import Lam.Program
-import Lam.Repl
-import Lam.Sugar (builtinOperators)
-import Lam.Syntax
-import Lam.Types
-import Lam.World
+import Lam.Library.Format (groupDigits, padLeft, padRight, center, zeroPad)
+import Lam.Library.Builtins (preludeConstructors)
+import Lam.Library.Stdlib (splitOn)
+import Lam.Text.Json (fromAeson, toAeson)
+import Lam.Source.Parser hiding (parseExpr)
+import qualified Lam.Source.Parser as P
+import Lam.Library.Prelude
+import Lam.Source.Pretty
+import Lam.Run.Program
+import Lam.Run.Repl
+import Lam.Source.Sugar (builtinOperators)
+import Lam.Source.Syntax
+import Lam.Typing.Types
+import Lam.Effect.World
 -- ANCHOR_END: head
 
 -- 📋 The operators of the Prelude (every file starts with them).

@@ -11,9 +11,9 @@ module Lam.Answers
 
 import qualified Data.Map as Map
 
-import Lam.Parser
-import Lam.Syntax
-import Lam.Types
+import Lam.Source.Parser
+import Lam.Source.Syntax
+import Lam.Typing.Types
 -- ANCHOR_END: head
 
 -- ANCHOR: lambdaCase

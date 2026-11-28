@@ -26,19 +26,21 @@ import System.FilePath (dropExtension, splitSearchPath, takeFileName)
 import Data.Text (Text)
 import System.IO (stderr)
 
-import Lam.Module (Files (..), diskFiles, importAt, loadProgram, runProgram)
-import Lam.Bundle
+import Lam.Typing.Module
+  (Files (..), diskFiles, importAt, loadProgram, runProgram)
+import Lam.Tool.Bundle
   ( Bundle (..), bundleFiles, includedFiles, readOwnBundle, recording
   , withIncluded, writeProgram )
-import Lam.Prelude (preludeSession)
-import Lam.Program (Ending (..), Session (..))
-import qualified Lam.Program as Program
-import Lam.Repl (Input (..), endingText, parseInput, step)
-import Lam.Guard (Options (..), guarded, readOptions, usage)
-import Lam.Settings (loadSettings)
-import Lam.OneLiner (Command (..), oneLinerUsage, readCommand, runOneLiner)
-import Lam.Io (Handler)
-import Lam.World (newDesk, newDice, realWorld, withOutside)
+import Lam.Library.Prelude (preludeSession)
+import Lam.Run.Program (Ending (..), Session (..))
+import qualified Lam.Run.Program as Program
+import Lam.Run.Repl (Input (..), endingText, parseInput, step)
+import Lam.Effect.Guard (Options (..), guarded, readOptions, usage)
+import Lam.Effect.Settings (loadSettings)
+import Lam.Tool.OneLiner
+  (Command (..), oneLinerUsage, readCommand, runOneLiner)
+import Lam.Effect.Io (Handler)
+import Lam.Effect.World (newDesk, newDice, realWorld, withOutside)
 
 -- ANCHOR: main
 -- 🚪 A program file made by lam compile has a bundle at its end: then

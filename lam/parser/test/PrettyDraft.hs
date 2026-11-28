@@ -8,8 +8,8 @@ module PrettyDraft (renderDraft) where
 import Data.Text (Text)
 import qualified Data.Text as T
 
-import Lam.Pretty (opSymbol)
-import Lam.Syntax
+import Lam.Source.Pretty (opSymbol)
+import Lam.Source.Syntax
 -- ANCHOR_END: head
 
 level :: Expr -> Int

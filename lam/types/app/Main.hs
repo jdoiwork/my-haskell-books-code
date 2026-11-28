@@ -15,7 +15,7 @@ import System.Environment (getArgs)
 import System.Exit (exitFailure)
 import System.IO (stderr)
 
-import Lam.Repl (Session, emptySession, runProgram, step)
+import Lam.Run.Repl (Session, emptySession, runProgram, step)
 
 main :: IO ()
 main = do

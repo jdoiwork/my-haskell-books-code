@@ -19,11 +19,11 @@ import Data.Text.Encoding (decodeUtf8)
 import Test.Hspec
 import Test.QuickCheck
 
-import Lam.Eval (ShellCommand (..))
-import Lam.Module (Files (..), loadProgram, runProgram)
-import Lam.Prelude (preludeSession)
-import Lam.Program (Ending (..))
-import Lam.World
+import Lam.Effect.World
+import Lam.Library.Prelude (preludeSession)
+import Lam.Run.Eval (ShellCommand (..))
+import Lam.Run.Program (Ending (..))
+import Lam.Typing.Module (Files (..), loadProgram, runProgram)
 -- ANCHOR_END: head
 
 -- ANCHOR: world

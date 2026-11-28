@@ -15,8 +15,8 @@ common shared
 
 library
   import:           shared
-  exposed-modules:  Lam.Syntax
-                    Lam.Pretty
+  exposed-modules:  Lam.Source.Syntax
+                    Lam.Source.Pretty
                     Lam.Examples
                     Lam.Answers
   hs-source-dirs:   src answers

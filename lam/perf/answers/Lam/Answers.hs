@@ -7,8 +7,8 @@ module Lam.Answers
   , foldConstants
   ) where
 
-import Lam.Eval
-import Lam.Syntax
+import Lam.Run.Eval
+import Lam.Source.Syntax
 
 -- ANCHOR: take
 -- ✂️ Step 1: List.take n xs, in Haskell. The Lam definition calls no

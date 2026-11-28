@@ -8,11 +8,11 @@ import Data.Text (Text)
 import Test.Hspec
 import Test.QuickCheck
 
-import Lam.Eval
-import Lam.Parser
-import Lam.Repl
-import Lam.Syntax
-import Lam.Types
+import Lam.Run.Eval
+import Lam.Run.Repl
+import Lam.Source.Parser
+import Lam.Source.Syntax
+import Lam.Typing.Types
 
 -- 🔍 Parse and show the type (or the type error).
 -- 読んで、型を見せる（または型のエラー）

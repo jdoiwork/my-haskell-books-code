@@ -19,13 +19,13 @@ import System.FilePath (splitSearchPath)
 import System.IO (stderr)
 import Text.Read (readMaybe)
 
-import Lam.Module (Files, diskFiles, importAt, loadProgram, runProgram)
-import Lam.Prelude (preludeSession)
-import Lam.Program (Ending (..), Session (..))
-import qualified Lam.Program as Program
-import Lam.Repl (Input (..), endingText, parseInput, step)
-import Lam.Io (Handler)
-import Lam.World (newDice, realWorld)
+import Lam.Typing.Module (Files, diskFiles, importAt, loadProgram, runProgram)
+import Lam.Library.Prelude (preludeSession)
+import Lam.Run.Program (Ending (..), Session (..))
+import qualified Lam.Run.Program as Program
+import Lam.Run.Repl (Input (..), endingText, parseInput, step)
+import Lam.Effect.Io (Handler)
+import Lam.Effect.World (newDice, realWorld)
 
 main :: IO ()
 main = do

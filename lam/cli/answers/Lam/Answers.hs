@@ -15,7 +15,7 @@ import Data.List (sortOn)
 import Data.Text (Text)
 import qualified Data.Text as T
 
-import Lam.Cli
+import Lam.Tool.Cli
 -- ANCHOR_END: head
 
 -- ANCHOR: distance

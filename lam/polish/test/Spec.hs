@@ -8,12 +8,12 @@ import qualified Data.Text.IO.Utf8 as Utf8
 import Test.Hspec
 import Text.Megaparsec (parse)
 
-import Lam.Parser
-import Lam.Prelude
-import Lam.Pretty
-import Lam.Program
-import Lam.Repl
-import Lam.Types
+import Lam.Library.Prelude
+import Lam.Run.Program
+import Lam.Run.Repl
+import Lam.Source.Parser
+import Lam.Source.Pretty
+import Lam.Typing.Types
 -- ANCHOR_END: head
 
 -- ANCHOR: golden

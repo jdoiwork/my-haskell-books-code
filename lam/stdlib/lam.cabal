@@ -16,22 +16,22 @@ common shared
 -- ANCHOR: lib
 library
   import:           shared
-  exposed-modules:  Lam.Syntax
-                    Lam.Pretty
+  exposed-modules:  Lam.Source.Syntax
+                    Lam.Source.Pretty
                     Lam.Examples
-                    Lam.Parser
-                    Lam.Eval
-                    Lam.Types
-                    Lam.Program
-                    Lam.Data
-                    Lam.Builtins
-                    Lam.Prelude
-                    Lam.Repl
-                    Lam.Sugar
-                    Lam.Float
-                    Lam.Class
-                    Lam.Json
-                    Lam.Stdlib
+                    Lam.Source.Parser
+                    Lam.Run.Eval
+                    Lam.Typing.Types
+                    Lam.Run.Program
+                    Lam.Typing.Data
+                    Lam.Library.Builtins
+                    Lam.Library.Prelude
+                    Lam.Run.Repl
+                    Lam.Source.Sugar
+                    Lam.Library.Float
+                    Lam.Typing.Class
+                    Lam.Text.Json
+                    Lam.Library.Stdlib
                     Lam.Answers
   hs-source-dirs:   src answers
   -- ANCHOR: deps

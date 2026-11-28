@@ -12,13 +12,13 @@ import Data.Either (isLeft)
 import Text.Megaparsec (eof)
 
 import Lam.Answers (shortRecord)
-import Lam.Parser
-import Lam.Prelude
-import Lam.Pretty
-import Lam.Program
-import Lam.Repl
-import Lam.Syntax
-import Lam.Types
+import Lam.Library.Prelude
+import Lam.Run.Program
+import Lam.Run.Repl
+import Lam.Source.Parser
+import Lam.Source.Pretty
+import Lam.Source.Syntax
+import Lam.Typing.Types
 -- ANCHOR_END: head
 
 -- ANCHOR: run

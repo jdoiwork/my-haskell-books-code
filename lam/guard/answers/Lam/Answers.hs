@@ -12,10 +12,10 @@ module Lam.Answers
 import Data.Text (Text)
 import qualified Data.Text as T
 
-import Lam.Builtins (con)
-import Lam.Eval
-import Lam.Guard (hostOf)
-import Lam.Io (Handler)
+import Lam.Effect.Guard (hostOf)
+import Lam.Effect.Io (Handler)
+import Lam.Library.Builtins (con)
+import Lam.Run.Eval
 
 -- ANCHOR: denyHosts
 -- 🚫 Step 1: --deny-net=ads.example. A host in the list is refused,

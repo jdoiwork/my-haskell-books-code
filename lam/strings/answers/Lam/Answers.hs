@@ -13,12 +13,12 @@ import qualified Data.Map as Map
 import qualified Data.Text as T
 import Text.Megaparsec (sepBy, try, (<|>))
 
-import Lam.Builtins
-import Lam.Eval
-import Lam.Parser
-import Lam.Program
-import Lam.Syntax
-import Lam.Types
+import Lam.Library.Builtins
+import Lam.Run.Eval
+import Lam.Run.Program
+import Lam.Source.Parser
+import Lam.Source.Syntax
+import Lam.Typing.Types
 -- ANCHOR_END: head
 
 -- ANCHOR: words

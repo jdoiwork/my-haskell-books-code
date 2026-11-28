@@ -15,9 +15,9 @@ import System.Environment (getArgs)
 import System.Exit (exitFailure)
 import System.IO (stderr)
 
-import Lam.Prelude (preludeSession)
-import Lam.Program (Session, loadProgram)
-import Lam.Repl (Input (..), parseInput, step)
+import Lam.Library.Prelude (preludeSession)
+import Lam.Run.Program (Session, loadProgram)
+import Lam.Run.Repl (Input (..), parseInput, step)
 
 main :: IO ()
 main = do

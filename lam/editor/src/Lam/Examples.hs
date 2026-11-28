@@ -8,7 +8,7 @@ module Lam.Examples
   , adder
   ) where
 
-import Lam.Syntax
+import Lam.Source.Syntax
 
 -- ANCHOR: double
 -- let double = \x -> x * 2 in double 21

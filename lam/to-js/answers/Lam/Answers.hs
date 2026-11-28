@@ -10,9 +10,9 @@ module Lam.Answers
 
 import Data.Text (Text)
 
-import Lam.Core (Core (..))
-import Lam.Syntax (Literal (..), Op (..))
-import Lam.ToJs (jsNatives, jsPrims)
+import Lam.Compile.Core (Core (..))
+import Lam.Compile.ToJs (jsNatives, jsPrims)
+import Lam.Source.Syntax (Literal (..), Op (..))
 
 -- ANCHOR: more
 -- 🧰 Steps 1 and 2: the names the runtime has with the answers of

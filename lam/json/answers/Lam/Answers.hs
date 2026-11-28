@@ -14,11 +14,11 @@ import qualified Data.Map as Map
 import qualified Data.Text.Lazy as TL
 import Data.Text.Lazy.Builder (toLazyText)
 
-import Lam.Builtins
-import Lam.Eval (Value (..))
-import Lam.Json (toAeson)
-import Lam.Program
-import Lam.Types
+import Lam.Library.Builtins
+import Lam.Run.Eval (Value (..))
+import Lam.Run.Program
+import Lam.Text.Json (toAeson)
+import Lam.Typing.Types
 -- ANCHOR_END: head
 
 -- ANCHOR: pretty

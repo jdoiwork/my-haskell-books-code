@@ -1010,9 +1010,9 @@ def read_int(s):
 
 # ANCHOR: actions
 # 📮 An IO value is a request, as data: making one does nothing. Only
-#    run does them (the same as lam's runner, Lam.Io).
+#    run does them (the same as lam's runner, Lam.Effect.Io).
 # IO の値は、データにした頼みごと。作っても何も起きない。やるのは run
-# だけ（lam の実行役 Lam.Io と同じ）
+# だけ（lam の実行役 Lam.Effect.Io と同じ）
 class Action:
     def __init__(self, kind, **fields):
         self.kind = kind

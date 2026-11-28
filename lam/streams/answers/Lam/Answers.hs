@@ -11,9 +11,9 @@ import qualified Data.ByteString as B
 import qualified Data.ByteString.Lazy as BL
 import qualified Data.Text as T
 
-import Lam.Builtins
-import Lam.Eval
-import Lam.Types
+import Lam.Library.Builtins
+import Lam.Run.Eval
+import Lam.Typing.Types
 
 -- ANCHOR: gunzip
 -- 🗜️ Step 4: Bytes.gunzip, the bytes of a .gz file made whole again.

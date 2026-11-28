@@ -11,8 +11,8 @@ module Lam.Answers
 
 import Text.Megaparsec (some, (<|>))
 
-import Lam.Parser
-import Lam.Syntax
+import Lam.Source.Parser
+import Lam.Source.Syntax
 -- ANCHOR_END: head
 
 -- ANCHOR: negative

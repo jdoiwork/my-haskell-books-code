@@ -10,7 +10,7 @@ import qualified Data.Map as Map
 import Data.Text (Text)
 import qualified Data.Text as T
 
-import Lam.Syntax
+import Lam.Source.Syntax
 
 -- 🪜 One line for each level, from 9 down to 0. Each operator is
 --    shown with its leaning: <+> (l), : (r), == (n).

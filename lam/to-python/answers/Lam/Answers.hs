@@ -16,10 +16,10 @@ import Data.Text (Text)
 import qualified Data.Text as T
 import qualified Data.Text.Encoding as TE
 
-import Lam.Backend (Backend (..))
-import Lam.Core
-import Lam.Syntax (Literal (..), Name, Op (..))
-import Lam.ToPython (pyNatives, pyPrims)
+import Lam.Compile.Backend (Backend (..))
+import Lam.Compile.Core
+import Lam.Compile.ToPython (pyNatives, pyPrims)
+import Lam.Source.Syntax (Literal (..), Name, Op (..))
 
 -- ANCHOR: more
 -- 🧰 Step 1: the names the runtime of Python has with the answer of

@@ -9,7 +9,7 @@ module Lam.Answers
   , twice
   ) where
 
-import Lam.Syntax
+import Lam.Source.Syntax
 -- ANCHOR_END: head
 
 -- ANCHOR: size

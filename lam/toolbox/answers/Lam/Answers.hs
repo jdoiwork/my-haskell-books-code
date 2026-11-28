@@ -18,7 +18,7 @@ import qualified Data.Text as T
 import qualified Data.Vector as V
 import System.FilePath (splitDirectories)
 
-import Lam.World (cleanPath)
+import Lam.Effect.World (cleanPath)
 
 -- ANCHOR: rules
 -- 🚫 Step 2: allow and deny. A command a deny list starts never runs,

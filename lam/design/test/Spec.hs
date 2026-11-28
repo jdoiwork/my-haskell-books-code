@@ -7,8 +7,8 @@ import Test.Hspec
 
 import Lam.Answers
 import Lam.Examples
-import Lam.Pretty
-import Lam.Syntax
+import Lam.Source.Pretty
+import Lam.Source.Syntax
 -- ANCHOR_END: head
 
 main :: IO ()

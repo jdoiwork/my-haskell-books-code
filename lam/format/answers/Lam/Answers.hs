@@ -12,8 +12,8 @@ import Data.Maybe (fromMaybe, isJust)
 import Text.Megaparsec (optional)
 import Text.Megaparsec.Char (char, string)
 
-import Lam.Parser
-import Lam.Syntax
+import Lam.Source.Parser
+import Lam.Source.Syntax
 -- ANCHOR_END: head
 
 -- ANCHOR: repr

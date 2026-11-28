@@ -8,7 +8,7 @@ module Lam.Answers
 
 import qualified Data.Text as T
 
-import Lam.Bundle (Bundle (..), readBundleOf)
+import Lam.Tool.Bundle (Bundle (..), readBundleOf)
 
 -- ANCHOR: peekBundle
 -- 🔍 Step 3: look into a program file made by lam compile, without

@@ -10,7 +10,7 @@ module Review.Optimize
   , optimizeDraft
   ) where
 
-import Lam.Syntax
+import Lam.Source.Syntax
 -- ANCHOR_END: head
 
 -- ANCHOR: optimize

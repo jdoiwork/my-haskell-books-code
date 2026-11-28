@@ -16,8 +16,8 @@ import System.Directory (listDirectory)
 import Test.Hspec
 import Test.QuickCheck
 
-import Lam.Module (Files (..), loadProgram)
-import Lam.Prelude (preludeSession)
+import Lam.Library.Prelude (preludeSession)
+import Lam.Typing.Module (Files (..), loadProgram)
 -- ANCHOR_END: head
 
 -- ANCHOR: run

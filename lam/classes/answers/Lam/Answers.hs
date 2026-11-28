@@ -11,8 +11,8 @@ import qualified Data.Map as Map
 import Data.Text (Text)
 import qualified Data.Text as T
 
-import Lam.Program (Session (..))
-import Lam.Types (DataTable (..))
+import Lam.Run.Program (Session (..))
+import Lam.Typing.Types (DataTable (..))
 
 -- ANCHOR: instanceList
 -- 📋 Step 4: the instances there are now, one a line, in the order of

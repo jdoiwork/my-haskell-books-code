@@ -11,10 +11,10 @@ import qualified Data.Set as Set
 import Data.Set (Set)
 import Data.Text (Text)
 
-import Lam.Module (readProgram)
-import Lam.Prelude (preludeSession)
-import Lam.Program
-import Lam.Syntax
+import Lam.Library.Prelude (preludeSession)
+import Lam.Run.Program
+import Lam.Source.Syntax
+import Lam.Typing.Module (readProgram)
 
 -- ANCHOR: shadowWarnings
 -- ⚠️ Step 2: a warning for a local name that hides a name defined at

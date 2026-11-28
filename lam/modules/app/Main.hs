@@ -16,10 +16,10 @@ import System.Exit (exitFailure)
 import System.FilePath (splitSearchPath)
 import System.IO (stderr)
 
-import Lam.Module (Files, diskFiles, importAt, loadProgram)
-import Lam.Prelude (preludeSession)
-import Lam.Program (Session)
-import Lam.Repl (Input (..), parseInput, step)
+import Lam.Library.Prelude (preludeSession)
+import Lam.Run.Program (Session)
+import Lam.Run.Repl (Input (..), parseInput, step)
+import Lam.Typing.Module (Files, diskFiles, importAt, loadProgram)
 
 main :: IO ()
 main = do

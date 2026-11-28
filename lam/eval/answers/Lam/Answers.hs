@@ -12,8 +12,8 @@ import qualified Data.Map as Map
 import Data.Text (Text)
 import qualified Data.Text as T
 
-import Lam.Eval
-import Lam.Syntax
+import Lam.Run.Eval
+import Lam.Source.Syntax
 -- ANCHOR_END: head
 
 -- ANCHOR: dynamic
