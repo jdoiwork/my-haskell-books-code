@@ -18,24 +18,24 @@ common shared
 
 library
   import:           shared
-  exposed-modules:  Tsundoku.Types
-                    Tsundoku.Rating
-                    Tsundoku.Reading
-                    Tsundoku.Card
-                    Tsundoku.Progress
+  exposed-modules:  ShelfAnswers.Model.LookBack
+                    ShelfAnswers.Model.Podcast
+                    ShelfAnswers.Progress.ColorBar
+                    ShelfAnswers.Progress.FirstUnread
+                    ShelfAnswers.Progress.HalfRead
+                    ShelfAnswers.Rating.ByKind
+                    ShelfAnswers.Rating.Grades
+                    ShelfAnswers.Rating.Recent
+                    ShelfAnswers.Rating.Weights
                     Tsundoku.Bar
-                    Tsundoku.Ranking
+                    Tsundoku.Card
                     Tsundoku.Chart
                     Tsundoku.Examples
-                    ShelfAnswers.Model.Podcast
-                    ShelfAnswers.Rating.Grades
-                    ShelfAnswers.Model.LookBack
-                    ShelfAnswers.Progress.HalfRead
-                    ShelfAnswers.Progress.FirstUnread
-                    ShelfAnswers.Progress.ColorBar
-                    ShelfAnswers.Rating.Weights
-                    ShelfAnswers.Rating.Recent
-                    ShelfAnswers.Rating.ByKind
+                    Tsundoku.Progress
+                    Tsundoku.Ranking
+                    Tsundoku.Rating
+                    Tsundoku.Reading
+                    Tsundoku.Types
   hs-source-dirs:   src answers
   -- unicode-show: to show Japanese as it is in GHCi (uprint)
   -- unicode-show：GHCi で日本語をそのまま見せるため（uprint）

@@ -19,64 +19,64 @@ common shared
 -- ANCHOR: library
 library
   import:           shared
-  exposed-modules:  Tsundoku.Types
-                    Tsundoku.Rating
-                    Tsundoku.Reading
-                    Tsundoku.Card
-                    Tsundoku.Progress
-                    Tsundoku.Bar
-                    Tsundoku.Ranking
-                    Tsundoku.Chart
-                    Tsundoku.Examples
-                    Tsundoku.Outline
-                    Tsundoku.Shelf
-                    Tsundoku.Shelf.Rows
-                    Tsundoku.Shelf.Memory
-                    Tsundoku.Shelf.Sqlite
-                    Tsundoku.Shelf.Postgres
-                    Tsundoku.Shelf.Config
-                    Tsundoku.Validation
-                    Tsundoku.Custom
-                    Tsundoku.Field
-                    Tsundoku.Query
-                    Tsundoku.Form
-                    Tsundoku.Isbn
-                    Tsundoku.Import.Types
-                    Tsundoku.Import.Epub
-                    Tsundoku.Import.Sample
-                    Tsundoku.Import.Pdf
-                    Tsundoku.Import.Http
-                    Tsundoku.Import.OpenBd
-                    Tsundoku.Import.Narou
-                    Tsundoku.Import
-                    Tsundoku.Search
-                    Tsundoku.Api.Json
-                    Tsundoku.Api.Routes
-                    Tsundoku.Api.Server
-                    Tsundoku.Api.Client
-                    ShelfAnswers.Model.Podcast
-                    ShelfAnswers.Rating.Grades
-                    ShelfAnswers.Model.LookBack
-                    ShelfAnswers.Progress.HalfRead
-                    ShelfAnswers.Progress.FirstUnread
-                    ShelfAnswers.Progress.ColorBar
-                    ShelfAnswers.Rating.Weights
-                    ShelfAnswers.Rating.Recent
-                    ShelfAnswers.Rating.ByKind
-                    ShelfAnswers.Store.Orphans
-                    ShelfAnswers.Store.Tags
-                    ShelfAnswers.Store.Move
-                    ShelfAnswers.Fields.Url
-                    ShelfAnswers.Fields.Redefine
+  exposed-modules:  ShelfAnswers.Api.Episodes
+                    ShelfAnswers.Api.Paging
                     ShelfAnswers.Fields.OrNot
-                    ShelfAnswers.Import.Ruby
+                    ShelfAnswers.Fields.Redefine
+                    ShelfAnswers.Fields.Url
                     ShelfAnswers.Import.Depth
                     ShelfAnswers.Import.Isbn13
+                    ShelfAnswers.Import.Ruby
+                    ShelfAnswers.Model.LookBack
+                    ShelfAnswers.Model.Podcast
+                    ShelfAnswers.Progress.ColorBar
+                    ShelfAnswers.Progress.FirstUnread
+                    ShelfAnswers.Progress.HalfRead
+                    ShelfAnswers.Rating.ByKind
+                    ShelfAnswers.Rating.Grades
+                    ShelfAnswers.Rating.Recent
+                    ShelfAnswers.Rating.Weights
                     ShelfAnswers.Search.NotesOnly
                     ShelfAnswers.Search.Spoilers
                     ShelfAnswers.Search.TitlesFirst
-                    ShelfAnswers.Api.Episodes
-                    ShelfAnswers.Api.Paging
+                    ShelfAnswers.Store.Move
+                    ShelfAnswers.Store.Orphans
+                    ShelfAnswers.Store.Tags
+                    Tsundoku.Api.Client
+                    Tsundoku.Api.Json
+                    Tsundoku.Api.Routes
+                    Tsundoku.Api.Server
+                    Tsundoku.Bar
+                    Tsundoku.Card
+                    Tsundoku.Chart
+                    Tsundoku.Custom
+                    Tsundoku.Examples
+                    Tsundoku.Field
+                    Tsundoku.Form
+                    Tsundoku.Import
+                    Tsundoku.Import.Epub
+                    Tsundoku.Import.Http
+                    Tsundoku.Import.Narou
+                    Tsundoku.Import.OpenBd
+                    Tsundoku.Import.Pdf
+                    Tsundoku.Import.Sample
+                    Tsundoku.Import.Types
+                    Tsundoku.Isbn
+                    Tsundoku.Outline
+                    Tsundoku.Progress
+                    Tsundoku.Query
+                    Tsundoku.Ranking
+                    Tsundoku.Rating
+                    Tsundoku.Reading
+                    Tsundoku.Search
+                    Tsundoku.Shelf
+                    Tsundoku.Shelf.Config
+                    Tsundoku.Shelf.Memory
+                    Tsundoku.Shelf.Postgres
+                    Tsundoku.Shelf.Rows
+                    Tsundoku.Shelf.Sqlite
+                    Tsundoku.Types
+                    Tsundoku.Validation
   hs-source-dirs:   src answers
   -- ANCHOR: deps
   -- unicode-show: to show Japanese as it is in GHCi (uprint)

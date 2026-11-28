@@ -17,13 +17,13 @@ common shared
 library
   import:           shared
   exposed-modules:  MiniRegex
-                    MiniRegex.Types
-                    MiniRegex.Pattern.Syntax
-                    MiniRegex.Pattern.Parser
-                    MiniRegex.Pattern.Pretty
                     MiniRegex.Engine
                     MiniRegex.Examples
+                    MiniRegex.Pattern.Parser
+                    MiniRegex.Pattern.Pretty
+                    MiniRegex.Pattern.Syntax
                     MiniRegex.Tools.Compat
+                    MiniRegex.Types
                     RegexAnswers
   hs-source-dirs:   src answers
   -- The parser, and the names of the groups it has read

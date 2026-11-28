@@ -17,33 +17,33 @@ common shared
 library
   import:           shared
   exposed-modules:  MiniRegex
-                    MiniRegex.Types
-                    MiniRegex.Pattern.Syntax
-                    MiniRegex.Pattern.Parser
-                    MiniRegex.Pattern.Pretty
-                    MiniRegex.Pattern.Groups
-                    MiniRegex.Pattern.Width
-                    MiniRegex.Match.Cursor
-                    MiniRegex.Match.Caps
-                    MiniRegex.Unicode
-                    MiniRegex.Match.Rules
-                    MiniRegex.Match.Candidates
-                    MiniRegex.Match.Continuation
-                    MiniRegex.Machine.Program
-                    MiniRegex.Machine.Compile
-                    MiniRegex.Backtrack.VM
-                    MiniRegex.Backtrack.Stack
+                    MiniRegex.Backtrack.Bounded
                     MiniRegex.Backtrack.STVM
+                    MiniRegex.Backtrack.Stack
+                    MiniRegex.Backtrack.VM
+                    MiniRegex.Engine
+                    MiniRegex.Examples
+                    MiniRegex.Linear.LazyDFA
                     MiniRegex.Linear.Pike
                     MiniRegex.Linear.PikeST
-                    MiniRegex.Backtrack.Bounded
-                    MiniRegex.Machine.Race
+                    MiniRegex.Machine.Compile
                     MiniRegex.Machine.Prefilter
-                    MiniRegex.Linear.LazyDFA
-                    MiniRegex.Engine
+                    MiniRegex.Machine.Program
+                    MiniRegex.Machine.Race
+                    MiniRegex.Match.Candidates
+                    MiniRegex.Match.Caps
+                    MiniRegex.Match.Continuation
+                    MiniRegex.Match.Cursor
+                    MiniRegex.Match.Rules
+                    MiniRegex.Pattern.Groups
+                    MiniRegex.Pattern.Parser
+                    MiniRegex.Pattern.Pretty
+                    MiniRegex.Pattern.Syntax
                     MiniRegex.Pattern.Template
-                    MiniRegex.Examples
+                    MiniRegex.Pattern.Width
                     MiniRegex.Tools.Compat
+                    MiniRegex.Types
+                    MiniRegex.Unicode
                     RegexAnswers
   hs-source-dirs:   src answers
   -- The parser, and the names of the groups it has read

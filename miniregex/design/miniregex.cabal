@@ -17,11 +17,11 @@ common shared
 library
   import:           shared
   exposed-modules:  MiniRegex
-                    MiniRegex.Types
-                    MiniRegex.Pattern.Syntax
                     MiniRegex.Engine
                     MiniRegex.Examples
+                    MiniRegex.Pattern.Syntax
                     MiniRegex.Tools.Compat
+                    MiniRegex.Types
                     RegexAnswers
   hs-source-dirs:   src answers
 
