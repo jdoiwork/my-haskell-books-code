@@ -17,8 +17,8 @@ import Test.QuickCheck
 import Tsundoku.Card (Card (..))
 import Tsundoku.Card (addNote)
 import Tsundoku.Examples (dragonCard, finishedDragon, nov, onDay, surely)
-import Tsundoku.Progress (finishedIn)
 import Tsundoku.Review (Seen (..))
+import Tsundoku.Search (trailTo)
 import Tsundoku.Types
 
 import Review.BookClub
@@ -37,14 +37,22 @@ lambdaCard, tsCard :: Card
 lambdaCard = case sampleClub of
   m : _ -> m.card
   []    -> finishedDragon
-tsCard = dragonCard
+tsCard = case sampleClub of
+  _ : m : _ -> m.card
+  _         -> dragonCard
 
--- 🎲 A reader who has read some of the dragon book's entries, in any order.
--- ドラゴン学の項目をいくつか（どんな順でも）読んだ人
-readerWith :: [Int] -> Card
-readerWith ns = dragonCard
+-- 🎲 A reader who has read some of the dragon book's entries, in any order
+--    (given as the numbers of a shelf that numbers the book from 1), on a
+--    shelf that numbers it from `at`.
+-- ドラゴン学の項目をいくつか（どんな順でも）読んだ人。読んだ項目は、この本に
+-- 1 から番号を振る本棚の番号で言う。その人の本棚は、at から番号を振る
+readerAt :: Int -> [Int] -> Card
+readerAt at ns = fromShelfAt at dragonCard
   { readLog = [ LogLine (nov 1) (EntryId n) | n <- ns ]
   , reading = Reading }
+
+readerWith :: [Int] -> Card
+readerWith = readerAt 1
 
 -- 🔒 ラムダくん's card with one more spoiler, on the whole work.
 -- ラムダくんのカードに、作品全体へのネタバレをもう1つ
@@ -78,6 +86,10 @@ main = hspec $ do
       bodies (seenBy lambdaCard lambdaCard) `shouldBe`
         [ Just "絵が多くて読みやすい", Just "火を吐かない種もいるとは！"
         , Just "最後は、竜と和解する" ]
+    -- 「番号がずれた本棚でも、見えるものは同じ」
+    it "sees the same whatever numbers the reader's shelf gave" $
+      seenBy (readerAt 45 [1 .. 5]) lambdaCard
+        `shouldBe` seenBy (readerWith [1 .. 5]) lambdaCard
     -- 「ラムダくんが、まだ話してはいけない章」
     it "says what ラムダくん should not talk about yet" $
       ahead lambdaCard tsCard `shouldBe`
@@ -91,11 +103,13 @@ main = hspec $ do
     --   読んだ項目のものだけ」
     prop "shows a spoiler only on an entry the reader has read" $
       forAll (sublistOf [1 .. 8]) $ \ns ->
+      forAll (chooseInt (1, 60)) $ \at ->
       forAll (elements [Piled, Reading, Paused]) $ \state ->
-        let reader = (readerWith ns) { reading = state }
-            read'  = finishedIn reader.readLog
+        let reader = (readerAt at ns) { reading = state }
+            read'  = trailsRead reader
+            onLambda e = trailTo e lambdaWithEnd.work.contents
         in  and [ case n.target of
-                    OnEntry e -> e `Set.member` read'
+                    OnEntry e -> onLambda e `Set.member` read'
                     OnWork    -> False
                 | Shown n <- seenBy reader lambdaWithEnd, n.spoiler ]
   -- ANCHOR_END: step3
@@ -107,7 +121,7 @@ main = hspec $ do
       meetingPoint sampleClub `shouldBe` Just "第2章 すみかと季節"
     -- 「飛ばし読みは、すき間の前まで」
     it "stops before a gap" $
-      meetingPoint [Member "a" (readerWith [1, 2, 4]), Member "b" lambdaCard]
+      meetingPoint [Member "a" (readerAt 45 [1, 2, 4]), Member "b" lambdaCard]
         `shouldBe` Just "第1章 見分け方"
     -- 「だれかが最初の項目も読んでいなければ、なし」
     it "is nothing when someone has not begun" $
@@ -116,7 +130,8 @@ main = hspec $ do
     -- 「最初の項目を読んでいれば、かならず集まれる」
     prop "has a point exactly when the first entry is read" $
       forAll (sublistOf [1 .. 8]) $ \ns ->
-        let club = [Member "a" (readerWith ns), Member "b" lambdaCard]
+      forAll (chooseInt (1, 60)) $ \at ->
+        let club = [Member "a" (readerAt at ns), Member "b" lambdaCard]
         in  isJust (meetingPoint club) === (1 `elem` ns)
   -- ANCHOR_END: step4
 -- ANCHOR_END: all

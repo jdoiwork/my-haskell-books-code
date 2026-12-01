@@ -227,7 +227,7 @@ GitHub Actions（`.github/workflows/ci.yml`）で、`cabal.project` のパッケ
 | 配って使ってもらう：docker compose で、コマンド1つで本棚を | [`tsundoku/docker/`](tsundoku/docker/)、[`tsundoku/mantine/`](tsundoku/mantine/) |
 | 読むだけの窓口を外に開く：servant の型で、書けない API を配る | [`tsundoku/readonly/`](tsundoku/readonly/)、[`tsundoku/docker/`](tsundoku/docker/)、[`langs/shelf-readonly/`](langs/shelf-readonly/) |
 | みんなの本棚を集める：読むだけのサーバーを束ねて、読書会を開く | [`tsundoku/gather/`](tsundoku/gather/)、[`tsundoku/readonly/`](tsundoku/readonly/)、[`langs/shelf-gather/`](langs/shelf-gather/) |
-| 第12部のふりかえり | [`tsundoku/docker/`](tsundoku/docker/)、[`review-tsundoku/`](review-tsundoku/) |
+| 第12部のふりかえり | [`tsundoku/gather/`](tsundoku/gather/)、[`review-tsundoku/`](review-tsundoku/) |
 
 ### 第13部 総合演習7：PCRE2 互換の正規表現エンジンを作る
 
