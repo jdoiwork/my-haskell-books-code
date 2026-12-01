@@ -1,0 +1,8 @@
+# The members of the reading circle: a name, then the URL of their
+# read-only window (shelf share). A name may have spaces.
+# 読書会のメンバー：名前と、その人の読むだけの窓口（shelf share）の URL。
+# 名前には空白があってよい
+ラムダくん  http://127.0.0.1:18801
+TS くん     http://127.0.0.1:18802
+Python くん http://127.0.0.1:18803
+Rust くん   http://127.0.0.1:18804

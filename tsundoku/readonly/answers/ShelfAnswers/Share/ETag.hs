@@ -33,7 +33,8 @@ etagOf body = TE.encodeUtf8 ("\"" <> T.pack (show (fnv1a text)) <> "\"")
 -- きたら、本体のない 304 にする
 etagged :: Middleware
 etagged app request reply = app request $ \response ->
-  if requestMethod request /= methodGet || responseStatus response /= status200
+  if requestMethod request /= methodGet
+       || responseStatus response /= status200
     then reply response
     else do
       body <- bodyOf response

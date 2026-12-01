@@ -128,8 +128,10 @@ shareSpec = do
       later <- dragonLater
       a <- first.works.listCards
       b <- later.works.listCards
-      let dragonOn cards = [ w | (_, c) <- cards, w <- [shareWork showNothing stranger c]
-                               , w.summary.key == dragonKey ]
+      let dragonOn cards =
+            [ w | (_, c) <- cards
+                , let w = shareWork showNothing stranger c
+                , w.summary.key == dragonKey ]
           keysOf w = concatMap flattenKeys w.toc
       map fst a `shouldBe` [WorkId 1]
       map fst b `shouldBe` [WorkId 1, WorkId 2, WorkId 3]
@@ -164,7 +166,8 @@ shareSpec = do
     -- 「読んだと言わない限り、どの読む人にもネタバレの本文は出ない」
     prop "never lets out a spoiler not reached" $
       forAll readers $ \reader ->
-        let out = LBS.toStrict (encode (shareWork showNothing reader dragonCard))
+        let shared = shareWork showNothing reader dragonCard
+            out    = LBS.toStrict (encode shared)
         in  not (spoilerBody `contains` out)
   -- ANCHOR_END: exitSpec
 
@@ -265,7 +268,8 @@ shareSpec = do
         get (asking 501) `shouldRespondWith` 400
   -- ANCHOR_END: answersSpec
   where
-    named t c = Work { title = t, creator = c, contents = dragonBook.contents }
+    named t c =
+      Work { title = t, creator = c, contents = dragonBook.contents }
     writes :: [Method]
     writes = [methodPost, methodPut, methodPatch, methodDelete]
     enc = TE.encodeUtf8

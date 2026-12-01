@@ -225,7 +225,8 @@ shareWork rules reader card = SharedWork
     done             = finishedIn card.readLog
     readIds          = Set.fromList
       [ e | e <- entryIds card.work.contents
-          , entryKey (trailTo e card.work.contents) `Set.member` reader.readKeys ]
+          , let k = entryKey (trailTo e card.work.contents)
+          , k `Set.member` reader.readKeys ]
     trailOf OnWork      = []
     trailOf (OnEntry e) = trailTo e card.work.contents
     veil (Shown note)   = OpenNote

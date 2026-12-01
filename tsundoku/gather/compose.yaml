@@ -1,0 +1,149 @@
+# ANCHOR: all
+# The shelf for people who do not build it: `docker compose up -d`.
+# Choose SQLite or PostgreSQL with COMPOSE_PROFILES in .env.
+# 本棚を、ビルドしない人のために：docker compose up -d。
+# SQLite か PostgreSQL かは、.env の COMPOSE_PROFILES で選ぶ
+
+# The project's name: containers and volumes are tsundoku-…, wherever
+# this folder is.
+# プロジェクトの名前。コンテナとボリュームは、このフォルダーがどこにあっても
+# tsundoku-… になる
+name: tsundoku
+
+# ANCHOR: common
+# What every shelf container shares. Only this machine may come in
+# (127.0.0.1); inside the container, the shelf waits on every address.
+# どの本棚のコンテナにも共通のもの。入ってこられるのは、このマシンだけ
+# （127.0.0.1）。コンテナの中では、本棚はどの住所でも待つ
+x-shelf: &shelf
+  image: ${TSUNDOKU_IMAGE:-tsundoku:0.1}
+  restart: unless-stopped
+  # the shelf is PID 1 in the container, and GHC's runtime stops on
+  # SIGINT (Ctrl-C), not on SIGTERM: stop it the way it listens to
+  # コンテナの中で本棚は PID 1。GHC の実行時の仕組みが受けて止まるのは
+  # SIGINT（Ctrl-C）で、SIGTERM ではない。聞こえる合図で止める
+  stop_signal: SIGINT
+  ports:
+    - "127.0.0.1:${TSUNDOKU_PORT:-8080}:8080"
+  networks:
+    default:
+      aliases: [shelf]
+# ANCHOR_END: common
+
+services:
+  # ANCHOR: sqlite
+  # SQLite: one container, and one volume for the file.
+  # SQLite：コンテナ1つと、ファイルのためのボリューム1つ
+  shelf-sqlite:
+    <<: *shelf
+    profiles: [sqlite]
+    environment:
+      TSUNDOKU_DB: sqlite:/data/tsundoku.db
+      TSUNDOKU_RATING: ${TSUNDOKU_RATING:-stars}
+    volumes:
+      - shelf-data:/data
+  # ANCHOR_END: sqlite
+
+  # ANCHOR: postgres
+  # PostgreSQL with PGroonga (Japanese full-text search). The password is
+  # a secret: a file, never written in this one.
+  # PostgreSQL と PGroonga（日本語の全文検索）。パスワードは secret：
+  # ファイルに置き、このファイルには決して書かない
+  shelf-postgres:
+    <<: *shelf
+    profiles: [postgres]
+    environment:
+      TSUNDOKU_DB: "postgres:host=db user=shelf dbname=tsundoku"
+      TSUNDOKU_DB_PASSWORD_FILE: /run/secrets/db_password
+      TSUNDOKU_RATING: ${TSUNDOKU_RATING:-stars}
+    secrets: [db_password]
+    volumes:
+      - shelf-files:/data
+    depends_on:
+      db:
+        condition: service_healthy
+
+  db:
+    image: groonga/pgroonga:4.1.0-debian-18
+    profiles: [postgres]
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: shelf
+      POSTGRES_DB: tsundoku
+      POSTGRES_PASSWORD_FILE: /run/secrets/db_password
+    secrets: [db_password]
+    volumes:
+      - pg-data:/var/lib/postgresql
+    # Ready when it answers pg_isready.
+    # pg_isready に答えたら、準備ができた
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "shelf", "-d", "tsundoku"]
+      interval: 2s
+      retries: 30
+  # ANCHOR_END: postgres
+
+  # ANCHOR: share
+  # The window for others, read only: only GET, at /works. It reads the
+  # same file as shelf-sqlite (the same volume). Its port is the only one
+  # that may open to other machines: TSUNDOKU_SHARE_ADDRESS in .env.
+  # ほかの人のための、読むだけの窓口：GET だけで、/works に。shelf-sqlite と
+  # 同じファイルを読む（同じボリューム）。ほかのマシンに開いてよいのは、
+  # このポートだけ：.env の TSUNDOKU_SHARE_ADDRESS で
+  shelf-share:
+    image: ${TSUNDOKU_IMAGE:-tsundoku:0.1}
+    profiles: [share]
+    restart: unless-stopped
+    stop_signal: SIGINT
+    command: ["shelf", "share", "8090"]
+    environment:
+      TSUNDOKU_DB: sqlite:/data/tsundoku.db
+      TSUNDOKU_SHARE: ${TSUNDOKU_SHARE:-}
+    volumes:
+      - shelf-data:/data
+    ports:
+      - "${TSUNDOKU_SHARE_ADDRESS:-127.0.0.1}:${TSUNDOKU_SHARE_PORT:-8090}:8090"
+  # ANCHOR_END: share
+
+  # ANCHOR: gather
+  # The gatherer of the reading circle: docker compose --profile gather
+  # up -d. club.txt (next to this file) says who the members are. It keeps
+  # no shelf of its own, so it needs no volume.
+  # 読書会の集め役：docker compose --profile gather up -d。メンバーは
+  # （このファイルのとなりの）club.txt が言う。自分の本棚は持たないので、
+  # ボリュームは要らない
+  shelf-gather:
+    image: ${TSUNDOKU_IMAGE:-tsundoku:0.1}
+    profiles: [gather]
+    restart: unless-stopped
+    stop_signal: SIGINT
+    command: ["shelf", "gather", "/club/club.txt", "8100"]
+    volumes:
+      - ./club.txt:/club/club.txt:ro
+    ports:
+      - "127.0.0.1:${TSUNDOKU_GATHER_PORT:-8100}:8100"
+  # ANCHOR_END: gather
+
+  # ANCHOR: tui
+  # The terminal screen: docker compose run --rm tui
+  # ターミナルの画面：docker compose run --rm tui
+  tui:
+    image: ${TSUNDOKU_IMAGE:-tsundoku:0.1}
+    profiles: [tui]
+    command: ["shelf-tui"]
+    environment:
+      TSUNDOKU_API: http://shelf:8080/api
+    stdin_open: true
+    tty: true
+  # ANCHOR_END: tui
+
+# ANCHOR: volumes
+volumes:
+  shelf-data:
+  shelf-files:
+  pg-data:
+
+secrets:
+  db_password:
+    file: ./db_password.txt
+# ANCHOR_END: volumes
+# ANCHOR_END: all
